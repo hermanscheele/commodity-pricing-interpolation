@@ -32,7 +32,7 @@ python3 code/sample_illiquid_prices.py
 ```
 
 #### Main result:
-<img src="figures/png/average_kriging_curve.png" width="400">
+<img src="figures/average_kriging_curve/historical_futures/png/average_kriging_curve.png" width="400">
 
 
 ### kriging_constrained.py

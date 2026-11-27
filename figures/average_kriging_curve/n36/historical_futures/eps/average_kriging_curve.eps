@@ -1,0 +1,6557 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%LanguageLevel: 3
+%%Title: average_kriging_curve.eps
+%%Creator: Matplotlib v3.10.9, https://matplotlib.org/
+%%CreationDate: Sun Nov  1 00:46:33 2026
+%%Orientation: portrait
+%%BoundingBox: 0 0 461 346
+%%HiResBoundingBox: 0.000000 0.000000 460.800000 345.600000
+%%EndComments
+%%BeginProlog
+/mpldict 9 dict def
+mpldict begin
+/_d { bind def } bind def
+/m { moveto } _d
+/l { lineto } _d
+/r { rlineto } _d
+/c { curveto } _d
+/cl { closepath } _d
+/ce { closepath eofill } _d
+/sc { setcachedevice } _d
+%!PS-Adobe-3.0 Resource-Font
+%%Creator: Converted from TrueType to Type 3 by Matplotlib.
+10 dict begin
+/FontName /DejaVuSans def
+/PaintType 0 def
+/FontMatrix [0.00048828125 0 0 0.00048828125 0 0] def
+/FontBBox [-2090 -948 3673 2524] def
+/FontType 3 def
+/Encoding [/space /parenleft /parenright /zero /one /two /three /four /five /six /seven /eight /nine /A /D /I /L /M /P /a /c /d /e /greaterequal /g /i /k /l /m /n /o /p /q /r /t /u /v /y] def
+/CharStrings 39 dict dup begin
+/.notdef 0 def
+/space{651 0 0 0 0 0 sc
+ce} _d
+/parenleft{799 0 176 -270 635 1554 sc
+635 1554 m
+546 1401 479 1249 436 1099 c
+393 949 371 797 371 643 c
+371 489 393 336 436 185 c
+480 34 546 -117 635 -270 c
+475 -270 l
+375 -113 300 41 250 192 c
+201 343 176 494 176 643 c
+176 792 201 941 250 1092 c
+299 1243 374 1397 475 1554 c
+635 1554 l
+
+ce} _d
+/parenright{799 0 164 -270 623 1554 sc
+164 1554 m
+324 1554 l
+424 1397 499 1243 548 1092 c
+598 941 623 792 623 643 c
+623 494 598 343 548 192 c
+499 41 424 -113 324 -270 c
+164 -270 l
+253 -117 319 34 362 185 c
+406 336 428 489 428 643 c
+428 797 406 949 362 1099 c
+319 1249 253 1401 164 1554 c
+
+ce} _d
+/zero{1303 0 135 -29 1167 1520 sc
+651 1360 m
+547 1360 469 1309 416 1206 c
+364 1104 338 950 338 745 c
+338 540 364 387 416 284 c
+469 182 547 131 651 131 c
+756 131 834 182 886 284 c
+939 387 965 540 965 745 c
+965 950 939 1104 886 1206 c
+834 1309 756 1360 651 1360 c
+
+651 1520 m
+818 1520 946 1454 1034 1321 c
+1123 1189 1167 997 1167 745 c
+1167 494 1123 302 1034 169 c
+946 37 818 -29 651 -29 c
+484 -29 356 37 267 169 c
+179 302 135 494 135 745 c
+135 997 179 1189 267 1321 c
+356 1454 484 1520 651 1520 c
+
+ce} _d
+/one{1303 0 225 0 1114 1493 sc
+254 170 m
+584 170 l
+584 1309 l
+225 1237 l
+225 1421 l
+582 1493 l
+784 1493 l
+784 170 l
+1114 170 l
+1114 0 l
+254 0 l
+254 170 l
+
+ce} _d
+/two{1303 0 150 0 1098 1520 sc
+393 170 m
+1098 170 l
+1098 0 l
+150 0 l
+150 170 l
+227 249 331 356 463 489 c
+596 623 679 709 713 748 c
+778 821 823 882 848 932 c
+874 983 887 1032 887 1081 c
+887 1160 859 1225 803 1275 c
+748 1325 675 1350 586 1350 c
+523 1350 456 1339 385 1317 c
+315 1295 240 1262 160 1217 c
+160 1421 l
+241 1454 317 1478 388 1495 c
+459 1512 523 1520 582 1520 c
+737 1520 860 1481 952 1404 c
+1044 1327 1090 1223 1090 1094 c
+1090 1033 1078 974 1055 919 c
+1032 864 991 800 930 725 c
+913 706 860 650 771 557 c
+682 465 556 336 393 170 c
+
+ce} _d
+/three{1303 0 156 -29 1139 1520 sc
+831 805 m
+928 784 1003 741 1057 676 c
+1112 611 1139 530 1139 434 c
+1139 287 1088 173 987 92 c
+886 11 742 -29 555 -29 c
+492 -29 428 -23 361 -10 c
+295 2 227 20 156 45 c
+156 240 l
+212 207 273 183 340 166 c
+407 149 476 141 549 141 c
+676 141 772 166 838 216 c
+905 266 938 339 938 434 c
+938 522 907 591 845 640 c
+784 690 698 715 588 715 c
+414 715 l
+414 881 l
+596 881 l
+695 881 771 901 824 940 c
+877 980 903 1037 903 1112 c
+903 1189 876 1247 821 1288 c
+767 1329 689 1350 588 1350 c
+533 1350 473 1344 410 1332 c
+347 1320 277 1301 201 1276 c
+201 1456 l
+278 1477 349 1493 416 1504 c
+483 1515 547 1520 606 1520 c
+759 1520 881 1485 970 1415 c
+1059 1346 1104 1252 1104 1133 c
+1104 1050 1080 980 1033 923 c
+986 866 918 827 831 805 c
+
+ce} _d
+/four{1303 0 100 0 1188 1493 sc
+774 1317 m
+264 520 l
+774 520 l
+774 1317 l
+
+721 1493 m
+975 1493 l
+975 520 l
+1188 520 l
+1188 352 l
+975 352 l
+975 0 l
+774 0 l
+774 352 l
+100 352 l
+100 547 l
+721 1493 l
+
+ce} _d
+/five{1303 0 158 -29 1124 1493 sc
+221 1493 m
+1014 1493 l
+1014 1323 l
+406 1323 l
+406 957 l
+435 967 465 974 494 979 c
+523 984 553 987 582 987 c
+749 987 881 941 978 850 c
+1075 759 1124 635 1124 479 c
+1124 318 1074 193 974 104 c
+874 15 733 -29 551 -29 c
+488 -29 424 -24 359 -13 c
+294 -2 227 14 158 35 c
+158 238 l
+218 205 280 181 344 165 c
+408 149 476 141 547 141 c
+662 141 754 171 821 232 c
+888 293 922 375 922 479 c
+922 583 888 665 821 726 c
+754 787 662 817 547 817 c
+493 817 439 811 385 799 c
+332 787 277 768 221 743 c
+221 1493 l
+
+ce} _d
+/six{1303 0 143 -29 1174 1520 sc
+676 827 m
+585 827 513 796 460 734 c
+407 672 381 587 381 479 c
+381 372 407 287 460 224 c
+513 162 585 131 676 131 c
+767 131 838 162 891 224 c
+944 287 971 372 971 479 c
+971 587 944 672 891 734 c
+838 796 767 827 676 827 c
+
+1077 1460 m
+1077 1276 l
+1026 1300 975 1318 923 1331 c
+872 1344 821 1350 770 1350 c
+637 1350 535 1305 464 1215 c
+394 1125 354 989 344 807 c
+383 865 433 909 492 940 c
+551 971 617 987 688 987 c
+838 987 956 941 1043 850 c
+1130 759 1174 636 1174 479 c
+1174 326 1129 203 1038 110 c
+947 17 827 -29 676 -29 c
+503 -29 371 37 280 169 c
+189 302 143 494 143 745 c
+143 981 199 1169 311 1309 c
+423 1450 573 1520 762 1520 c
+813 1520 864 1515 915 1505 c
+967 1495 1021 1480 1077 1460 c
+
+ce} _d
+/seven{1303 0 168 0 1128 1493 sc
+168 1493 m
+1128 1493 l
+1128 1407 l
+586 0 l
+375 0 l
+885 1323 l
+168 1323 l
+168 1493 l
+
+ce} _d
+/eight{1303 0 139 -29 1163 1520 sc
+651 709 m
+555 709 479 683 424 632 c
+369 581 342 510 342 420 c
+342 330 369 259 424 208 c
+479 157 555 131 651 131 c
+747 131 823 157 878 208 c
+933 260 961 331 961 420 c
+961 510 933 581 878 632 c
+823 683 748 709 651 709 c
+
+449 795 m
+362 816 295 857 246 916 c
+198 975 174 1048 174 1133 c
+174 1252 216 1347 301 1416 c
+386 1485 503 1520 651 1520 c
+800 1520 916 1485 1001 1416 c
+1086 1347 1128 1252 1128 1133 c
+1128 1048 1104 975 1055 916 c
+1007 857 940 816 854 795 c
+951 772 1027 728 1081 662 c
+1136 596 1163 515 1163 420 c
+1163 275 1119 164 1030 87 c
+942 10 816 -29 651 -29 c
+486 -29 360 10 271 87 c
+183 164 139 275 139 420 c
+139 515 166 596 221 662 c
+276 728 352 772 449 795 c
+
+375 1114 m
+375 1037 399 976 447 933 c
+496 890 564 868 651 868 c
+738 868 805 890 854 933 c
+903 976 928 1037 928 1114 c
+928 1191 903 1252 854 1295 c
+805 1338 738 1360 651 1360 c
+564 1360 496 1338 447 1295 c
+399 1252 375 1191 375 1114 c
+
+ce} _d
+/nine{1303 0 129 -29 1159 1520 sc
+225 31 m
+225 215 l
+276 191 327 173 379 160 c
+431 147 482 141 532 141 c
+665 141 767 186 837 275 c
+908 365 948 501 958 684 c
+919 627 870 583 811 552 c
+752 521 686 506 614 506 c
+465 506 346 551 259 641 c
+172 732 129 855 129 1012 c
+129 1165 174 1288 265 1381 c
+356 1474 476 1520 627 1520 c
+800 1520 931 1454 1022 1321 c
+1113 1189 1159 997 1159 745 c
+1159 510 1103 322 991 181 c
+880 41 730 -29 541 -29 c
+490 -29 439 -24 387 -14 c
+335 -4 281 11 225 31 c
+
+627 664 m
+718 664 789 695 842 757 c
+895 819 922 904 922 1012 c
+922 1119 895 1204 842 1266 c
+789 1329 718 1360 627 1360 c
+536 1360 464 1329 411 1266 c
+358 1204 332 1119 332 1012 c
+332 904 358 819 411 757 c
+464 695 536 664 627 664 c
+
+ce} _d
+/A{1401 0 16 0 1384 1493 sc
+700 1294 m
+426 551 l
+975 551 l
+700 1294 l
+
+586 1493 m
+815 1493 l
+1384 0 l
+1174 0 l
+1038 383 l
+365 383 l
+229 0 l
+16 0 l
+586 1493 l
+
+ce} _d
+/D{1577 0 201 0 1456 1493 sc
+403 1327 m
+403 166 l
+647 166 l
+853 166 1004 213 1099 306 c
+1195 399 1243 547 1243 748 c
+1243 948 1195 1094 1099 1187 c
+1004 1280 853 1327 647 1327 c
+403 1327 l
+
+201 1493 m
+616 1493 l
+905 1493 1118 1433 1253 1312 c
+1388 1192 1456 1004 1456 748 c
+1456 491 1388 302 1252 181 c
+1116 60 904 0 616 0 c
+201 0 l
+201 1493 l
+
+ce} _d
+/I{604 0 201 0 403 1493 sc
+201 1493 m
+403 1493 l
+403 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/L{1141 0 201 0 1130 1493 sc
+201 1493 m
+403 1493 l
+403 170 l
+1130 170 l
+1130 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/M{1767 0 201 0 1567 1493 sc
+201 1493 m
+502 1493 l
+883 477 l
+1266 1493 l
+1567 1493 l
+1567 0 l
+1370 0 l
+1370 1311 l
+985 287 l
+782 287 l
+397 1311 l
+397 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/P{1235 0 201 0 1165 1493 sc
+403 1327 m
+403 766 l
+657 766 l
+751 766 824 790 875 839 c
+926 888 952 957 952 1047 c
+952 1136 926 1205 875 1254 c
+824 1303 751 1327 657 1327 c
+403 1327 l
+
+201 1493 m
+657 1493 l
+824 1493 951 1455 1036 1379 c
+1122 1304 1165 1193 1165 1047 c
+1165 900 1122 788 1036 713 c
+951 638 824 600 657 600 c
+403 600 l
+403 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/a{1255 0 123 -29 1069 1147 sc
+702 563 m
+553 563 450 546 393 512 c
+336 478 307 420 307 338 c
+307 273 328 221 371 182 c
+414 144 473 125 547 125 c
+649 125 731 161 792 233 c
+854 306 885 402 885 522 c
+885 563 l
+702 563 l
+
+1069 639 m
+1069 0 l
+885 0 l
+885 170 l
+843 102 791 52 728 19 c
+665 -13 589 -29 498 -29 c
+383 -29 292 3 224 67 c
+157 132 123 218 123 326 c
+123 452 165 547 249 611 c
+334 675 460 707 627 707 c
+885 707 l
+885 725 l
+885 810 857 875 801 921 c
+746 968 668 991 567 991 c
+503 991 441 983 380 968 c
+319 953 261 930 205 899 c
+205 1069 l
+272 1095 338 1114 401 1127 c
+464 1140 526 1147 586 1147 c
+748 1147 869 1105 949 1021 c
+1029 937 1069 810 1069 639 c
+
+ce} _d
+/c{1126 0 113 -29 999 1147 sc
+999 1077 m
+999 905 l
+947 934 895 955 842 969 c
+790 984 737 991 684 991 c
+565 991 472 953 406 877 c
+340 802 307 696 307 559 c
+307 422 340 316 406 240 c
+472 165 565 127 684 127 c
+737 127 790 134 842 148 c
+895 163 947 184 999 213 c
+999 43 l
+948 19 894 1 839 -11 c
+784 -23 726 -29 664 -29 c
+495 -29 361 24 262 130 c
+163 236 113 379 113 559 c
+113 742 163 885 263 990 c
+364 1095 501 1147 676 1147 c
+733 1147 788 1141 842 1129 c
+896 1118 948 1100 999 1077 c
+
+ce} _d
+/d{1300 0 113 -29 1114 1556 sc
+930 950 m
+930 1556 l
+1114 1556 l
+1114 0 l
+930 0 l
+930 168 l
+891 101 842 52 783 19 c
+724 -13 654 -29 571 -29 c
+436 -29 325 25 240 133 c
+155 241 113 383 113 559 c
+113 735 155 877 240 985 c
+325 1093 436 1147 571 1147 c
+654 1147 724 1131 783 1098 c
+842 1066 891 1017 930 950 c
+
+303 559 m
+303 424 331 317 386 240 c
+442 163 519 125 616 125 c
+713 125 790 163 846 240 c
+902 317 930 424 930 559 c
+930 694 902 800 846 877 c
+790 954 713 993 616 993 c
+519 993 442 954 386 877 c
+331 800 303 694 303 559 c
+
+ce} _d
+/e{1260 0 113 -29 1151 1147 sc
+1151 606 m
+1151 516 l
+305 516 l
+313 389 351 293 419 226 c
+488 160 583 127 705 127 c
+776 127 844 136 910 153 c
+977 170 1043 196 1108 231 c
+1108 57 l
+1042 29 974 8 905 -7 c
+836 -22 765 -29 694 -29 c
+515 -29 374 23 269 127 c
+165 231 113 372 113 549 c
+113 732 162 878 261 985 c
+360 1093 494 1147 662 1147 c
+813 1147 932 1098 1019 1001 c
+1107 904 1151 773 1151 606 c
+
+967 660 m
+966 761 937 841 882 901 c
+827 961 755 991 664 991 c
+561 991 479 962 417 904 c
+356 846 320 764 311 659 c
+967 660 l
+
+ce} _d
+/greaterequal{1716 0 217 0 1499 1192 sc
+217 1016 m
+217 1192 l
+1499 825 l
+1499 655 l
+217 287 l
+217 465 l
+1178 739 l
+217 1016 l
+
+1499 170 m
+1499 0 l
+217 0 l
+217 170 l
+1499 170 l
+
+ce} _d
+/g{1300 0 113 -426 1114 1147 sc
+930 573 m
+930 706 902 810 847 883 c
+792 956 715 993 616 993 c
+517 993 440 956 385 883 c
+330 810 303 706 303 573 c
+303 440 330 337 385 264 c
+440 191 517 154 616 154 c
+715 154 792 191 847 264 c
+902 337 930 440 930 573 c
+
+1114 139 m
+1114 -52 1072 -193 987 -286 c
+902 -379 773 -426 598 -426 c
+533 -426 472 -421 415 -411 c
+358 -402 302 -387 248 -367 c
+248 -188 l
+302 -217 355 -239 408 -253 c
+461 -267 514 -274 569 -274 c
+690 -274 780 -242 840 -179 c
+900 -116 930 -21 930 106 c
+930 197 l
+892 131 843 82 784 49 c
+725 16 654 0 571 0 c
+434 0 323 52 239 157 c
+155 262 113 400 113 573 c
+113 746 155 885 239 990 c
+323 1095 434 1147 571 1147 c
+654 1147 725 1131 784 1098 c
+843 1065 892 1016 930 950 c
+930 1120 l
+1114 1120 l
+1114 139 l
+
+ce} _d
+/i{569 0 193 0 377 1556 sc
+193 1120 m
+377 1120 l
+377 0 l
+193 0 l
+193 1120 l
+
+193 1556 m
+377 1556 l
+377 1323 l
+193 1323 l
+193 1556 l
+
+ce} _d
+/k{1186 0 186 0 1180 1556 sc
+186 1556 m
+371 1556 l
+371 637 l
+920 1120 l
+1155 1120 l
+561 596 l
+1180 0 l
+940 0 l
+371 547 l
+371 0 l
+186 0 l
+186 1556 l
+
+ce} _d
+/l{569 0 193 0 377 1556 sc
+193 1556 m
+377 1556 l
+377 0 l
+193 0 l
+193 1556 l
+
+ce} _d
+/m{1995 0 186 0 1821 1147 sc
+1065 905 m
+1111 988 1166 1049 1230 1088 c
+1294 1127 1369 1147 1456 1147 c
+1573 1147 1663 1106 1726 1024 c
+1789 943 1821 827 1821 676 c
+1821 0 l
+1636 0 l
+1636 670 l
+1636 777 1617 857 1579 909 c
+1541 961 1483 987 1405 987 c
+1310 987 1234 955 1179 892 c
+1124 829 1096 742 1096 633 c
+1096 0 l
+911 0 l
+911 670 l
+911 778 892 858 854 909 c
+816 961 757 987 678 987 c
+584 987 509 955 454 891 c
+399 828 371 742 371 633 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+413 1015 463 1065 522 1098 c
+581 1131 650 1147 731 1147 c
+812 1147 881 1126 938 1085 c
+995 1044 1038 984 1065 905 c
+
+ce} _d
+/n{1298 0 186 0 1124 1147 sc
+1124 676 m
+1124 0 l
+940 0 l
+940 670 l
+940 776 919 855 878 908 c
+837 961 775 987 692 987 c
+593 987 514 955 457 892 c
+400 829 371 742 371 633 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+415 1013 467 1064 526 1097 c
+586 1130 655 1147 733 1147 c
+862 1147 959 1107 1025 1027 c
+1091 948 1124 831 1124 676 c
+
+ce} _d
+/o{1253 0 113 -29 1141 1147 sc
+627 991 m
+528 991 450 952 393 875 c
+336 798 307 693 307 559 c
+307 425 335 319 392 242 c
+449 165 528 127 627 127 c
+725 127 803 166 860 243 c
+917 320 946 426 946 559 c
+946 692 917 797 860 874 c
+803 952 725 991 627 991 c
+
+627 1147 m
+787 1147 913 1095 1004 991 c
+1095 887 1141 743 1141 559 c
+1141 376 1095 232 1004 127 c
+913 23 787 -29 627 -29 c
+466 -29 340 23 249 127 c
+158 232 113 376 113 559 c
+113 743 158 887 249 991 c
+340 1095 466 1147 627 1147 c
+
+ce} _d
+/p{1300 0 186 -426 1188 1147 sc
+371 168 m
+371 -426 l
+186 -426 l
+186 1120 l
+371 1120 l
+371 950 l
+410 1017 458 1066 517 1098 c
+576 1131 647 1147 729 1147 c
+865 1147 975 1093 1060 985 c
+1145 877 1188 735 1188 559 c
+1188 383 1145 241 1060 133 c
+975 25 865 -29 729 -29 c
+647 -29 576 -13 517 19 c
+458 52 410 101 371 168 c
+
+997 559 m
+997 694 969 800 913 877 c
+858 954 781 993 684 993 c
+587 993 510 954 454 877 c
+399 800 371 694 371 559 c
+371 424 399 317 454 240 c
+510 163 587 125 684 125 c
+781 125 858 163 913 240 c
+969 317 997 424 997 559 c
+
+ce} _d
+/q{1300 0 113 -426 1114 1147 sc
+303 559 m
+303 424 331 317 386 240 c
+442 163 519 125 616 125 c
+713 125 790 163 846 240 c
+902 317 930 424 930 559 c
+930 694 902 800 846 877 c
+790 954 713 993 616 993 c
+519 993 442 954 386 877 c
+331 800 303 694 303 559 c
+
+930 168 m
+891 101 842 52 783 19 c
+724 -13 654 -29 571 -29 c
+436 -29 325 25 240 133 c
+155 241 113 383 113 559 c
+113 735 155 877 240 985 c
+325 1093 436 1147 571 1147 c
+654 1147 724 1131 783 1098 c
+842 1066 891 1017 930 950 c
+930 1120 l
+1114 1120 l
+1114 -426 l
+930 -426 l
+930 168 l
+
+ce} _d
+/r{842 0 186 0 842 1147 sc
+842 948 m
+821 960 799 969 774 974 c
+750 980 723 983 694 983 c
+590 983 510 949 454 881 c
+399 814 371 717 371 590 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+410 1014 460 1064 522 1097 c
+584 1130 659 1147 748 1147 c
+761 1147 775 1146 790 1144 c
+805 1143 822 1140 841 1137 c
+842 948 l
+
+ce} _d
+/t{803 0 55 0 754 1438 sc
+375 1438 m
+375 1120 l
+754 1120 l
+754 977 l
+375 977 l
+375 369 l
+375 278 387 219 412 193 c
+437 167 488 154 565 154 c
+754 154 l
+754 0 l
+565 0 l
+423 0 325 26 271 79 c
+217 132 190 229 190 369 c
+190 977 l
+55 977 l
+55 1120 l
+190 1120 l
+190 1438 l
+375 1438 l
+
+ce} _d
+/u{1298 0 174 -29 1112 1147 sc
+174 442 m
+174 1120 l
+358 1120 l
+358 449 l
+358 343 379 263 420 210 c
+461 157 523 131 606 131 c
+705 131 784 163 841 226 c
+899 289 928 376 928 485 c
+928 1120 l
+1112 1120 l
+1112 0 l
+928 0 l
+928 172 l
+883 104 831 53 772 20 c
+713 -13 645 -29 567 -29 c
+438 -29 341 11 274 91 c
+207 171 174 288 174 442 c
+
+637 1147 m
+637 1147 l
+
+ce} _d
+/v{1212 0 61 0 1151 1120 sc
+61 1120 m
+256 1120 l
+606 180 l
+956 1120 l
+1151 1120 l
+731 0 l
+481 0 l
+61 1120 l
+
+ce} _d
+/y{1212 0 61 -426 1151 1120 sc
+659 -104 m
+607 -237 556 -324 507 -365 c
+458 -406 392 -426 309 -426 c
+162 -426 l
+162 -272 l
+270 -272 l
+321 -272 360 -260 388 -236 c
+416 -212 447 -155 481 -66 c
+514 18 l
+61 1120 l
+256 1120 l
+606 244 l
+956 1120 l
+1151 1120 l
+659 -104 l
+
+ce} _d
+end readonly def
+
+/BuildGlyph {
+ exch begin
+ CharStrings exch
+ 2 copy known not {pop /.notdef} if
+ true 3 1 roll get exec
+ end
+} _d
+
+/BuildChar {
+ 1 index /Encoding get exch get
+ 1 index /BuildGlyph get exec
+} _d
+
+FontName currentdict end definefont pop
+end
+%%EndProlog
+mpldict begin
+0 0 translate
+0 0 460.8 345.6 rectclip
+gsave
+0 0 m
+460.8 0 l
+460.8 345.6 l
+0 345.6 l
+cl
+1 setgray
+fill
+grestore
+gsave
+44.66 84.53 m
+450 84.53 l
+450 334.8 l
+44.66 334.8 l
+cl
+1 setgray
+fill
+grestore
+0.8 setlinewidth
+1 setlinejoin
+2 setlinecap
+[] 0 setdash
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 84.53 m
+63.084545 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+63.0845 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+65.8424 28.4206 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /four glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+73.612857 84.53 m
+73.612857 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+73.6129 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+76.3707 28.4206 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /five glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+84.141169 84.53 m
+84.141169 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+84.1412 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+86.899 28.4206 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /eight glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+94.669481 84.53 m
+94.669481 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+94.6695 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+97.4273 28.4206 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /nine glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+105.197792 84.53 m
+105.197792 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+105.198 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+107.956 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /zero glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+115.726104 84.53 m
+115.726104 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+115.726 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+118.484 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /one glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+126.254416 84.53 m
+126.254416 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+126.254 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+129.012 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /two glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+136.782727 84.53 m
+136.782727 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+136.783 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+139.541 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /five glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+147.311039 84.53 m
+147.311039 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+147.311 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+150.069 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /six glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+157.839351 84.53 m
+157.839351 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+157.839 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+160.597 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /seven glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+168.367662 84.53 m
+168.367662 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+168.368 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+171.125 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /eight glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+178.895974 84.53 m
+178.895974 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+178.896 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+181.654 28.4206 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /nine glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+189.424286 84.53 m
+189.424286 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+189.424 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+192.182 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /two glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+199.952597 84.53 m
+199.952597 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+199.953 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+202.71 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /three glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+210.480909 84.53 m
+210.480909 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+210.481 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+213.239 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /four glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+221.009221 84.53 m
+221.009221 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+221.009 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+223.767 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /five glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+231.537532 84.53 m
+231.537532 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+231.538 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+234.295 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /six glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+242.065844 84.53 m
+242.065844 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+242.066 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+244.824 28.4206 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /nine glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+252.594156 84.53 m
+252.594156 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+252.594 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+255.352 28.4206 translate
+90 rotate
+0 0 m /three glyphshow
+6.3623 0 m /zero glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /A glyphshow
+22.7441 0 m /p glyphshow
+29.0918 0 m /r glyphshow
+33.2031 0 m /space glyphshow
+36.3818 0 m /two glyphshow
+42.7441 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+263.122468 84.53 m
+263.122468 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+263.122 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+265.88 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /one glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+273.650779 84.53 m
+273.650779 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+273.651 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+276.409 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /two glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+284.179091 84.53 m
+284.179091 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+284.179 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+286.937 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /three glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+294.707403 84.53 m
+294.707403 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+294.707 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+297.465 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /six glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+305.235714 84.53 m
+305.235714 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+305.236 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+307.994 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /seven glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+315.764026 84.53 m
+315.764026 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+315.764 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+318.522 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /eight glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+326.292338 84.53 m
+326.292338 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+326.292 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+329.05 25.0456 translate
+90 rotate
+0 0 m /zero glyphshow
+6.3623 0 m /nine glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+336.820649 84.53 m
+336.820649 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+336.821 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+339.578 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /zero glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+347.348961 84.53 m
+347.348961 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+347.349 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+350.107 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /three glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+357.877273 84.53 m
+357.877273 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+357.877 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+360.635 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /four glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+368.405584 84.53 m
+368.405584 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+368.406 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+371.163 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /five glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+378.933896 84.53 m
+378.933896 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+378.934 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+381.692 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /six glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+389.462208 84.53 m
+389.462208 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+389.462 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+392.22 25.0456 translate
+90 rotate
+0 0 m /one glyphshow
+6.3623 0 m /seven glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+399.990519 84.53 m
+399.990519 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+399.991 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+402.748 25.0456 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /zero glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+410.518831 84.53 m
+410.518831 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+410.519 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+413.277 25.0456 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /one glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+421.047143 84.53 m
+421.047143 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+421.047 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+423.805 25.0456 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /two glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+431.575455 84.53 m
+431.575455 334.8 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+431.575 84.53 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+434.333 25.0456 translate
+90 rotate
+0 0 m /two glyphshow
+6.3623 0 m /three glyphshow
+12.7246 0 m /space glyphshow
+15.9033 0 m /M glyphshow
+24.5312 0 m /a glyphshow
+30.6592 0 m /y glyphshow
+36.5771 0 m /space glyphshow
+39.7559 0 m /two glyphshow
+46.1182 0 m /four glyphshow
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+235.377 13.4519 translate
+0 rotate
+0 0 m /D glyphshow
+7.7002 0 m /a glyphshow
+13.8281 0 m /t glyphshow
+17.749 0 m /e glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 95.457082 m
+450 95.457082 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 95.4571 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 91.6602 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /two glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 140.339782 m
+450 140.339782 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 140.34 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 136.543 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /three glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 185.222482 m
+450 185.222482 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 185.222 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 181.426 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /four glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 230.105182 m
+450 230.105182 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 230.105 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 226.308 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /five glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 274.987882 m
+450 274.987882 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 274.988 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 271.191 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /six glyphshow
+grestore
+2 setlinecap
+0.69 setgray
+gsave
+44.66 84.53 405.34 250.27 rectclip
+44.66 319.870582 m
+450 319.870582 l
+stroke
+grestore
+0 setlinecap
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+44.66 319.871 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+24.9413 316.074 translate
+0 rotate
+0 0 m /seven glyphshow
+6.3623 0 m /seven glyphshow
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+18.8631 197.438 translate
+90 rotate
+0 0 m /P glyphshow
+5.90527 0 m /r glyphshow
+10.0166 0 m /i glyphshow
+12.7949 0 m /c glyphshow
+18.293 0 m /e glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+0 0 1 setrgbcolor
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.891782 l
+64.561463 295.778024 l
+65.299922 302.084955 l
+66.03838 306.903191 l
+66.776839 310.339818 l
+67.515298 312.51595 l
+68.253757 313.563915 l
+68.992215 313.624181 l
+69.730674 312.842106 l
+70.469133 311.364647 l
+71.207592 309.337104 l
+72.684509 304.186467 l
+75.638344 292.835181 l
+77.115261 288.059542 l
+78.592179 284.433936 l
+79.330638 283.09929 l
+80.069096 282.083336 l
+80.807555 281.373087 l
+81.546014 280.947375 l
+82.284473 280.778714 l
+83.022931 280.835157 l
+83.76139 281.082029 l
+85.238308 282.004042 l
+87.453684 283.949349 l
+89.66906 285.892329 l
+91.145977 286.911808 l
+92.622895 287.580116 l
+93.361354 287.756629 l
+94.099812 287.816437 l
+94.838271 287.751802 l
+95.57673 287.555702 l
+96.315189 287.221954 l
+97.053647 286.745513 l
+97.792106 286.122911 l
+99.269024 284.436738 l
+100.745941 282.190686 l
+102.222858 279.47865 l
+106.653611 270.767937 l
+107.39207 269.670358 l
+108.130528 268.807006 l
+108.868987 268.228381 l
+109.607446 267.98164 l
+110.345905 268.108578 l
+111.084363 268.643629 l
+111.822822 269.611968 l
+112.561281 271.027829 l
+113.299739 272.893104 l
+114.038198 275.196313 l
+115.515116 281.000782 l
+116.992033 288.072548 l
+121.422786 310.605675 l
+122.899703 316.101692 l
+123.638162 318.097536 l
+124.376621 319.516056 l
+125.115079 320.320465 l
+125.853538 320.492019 l
+126.591997 320.030897 l
+127.330455 318.956407 l
+128.068914 317.306484 l
+128.807373 315.136491 l
+130.28429 309.533197 l
+132.499667 299.364057 l
+134.715043 289.521796 l
+136.19196 284.370963 l
+136.930419 282.421461 l
+137.668878 280.942518 l
+138.407336 279.951656 l
+139.145795 279.448015 l
+139.884254 279.412805 l
+140.622713 279.8104 l
+141.361171 280.590031 l
+142.09963 281.687988 l
+143.576548 284.535341 l
+145.791924 289.167288 l
+146.530383 290.469492 l
+147.268841 291.523522 l
+148.0073 292.265971 l
+148.745759 292.644741 l
+149.484218 292.620312 l
+150.222676 292.16649 l
+150.961135 291.270653 l
+151.699594 289.933483 l
+152.438052 288.168255 l
+153.176511 285.99972 l
+154.653429 280.600156 l
+156.130346 274.101527 l
+159.82264 255.937944 l
+162.038016 245.751556 l
+163.514934 239.859751 l
+164.991851 234.848993 l
+166.468768 230.751233 l
+167.945686 227.523113 l
+169.422603 225.067711 l
+170.899521 223.254829 l
+172.376438 221.936634 l
+173.853356 220.957344 l
+178.284108 218.450343 l
+179.761026 217.221685 l
+181.237943 215.54431 l
+182.714861 213.300531 l
+184.191778 210.420334 l
+185.668696 206.902298 l
+187.145613 202.831511 l
+192.314824 187.657127 l
+193.791742 184.518439 l
+194.5302 183.393757 l
+195.268659 182.622729 l
+196.007118 182.240606 l
+196.745577 182.274732 l
+197.484035 182.743274 l
+198.222494 183.654236 l
+198.960953 185.004776 l
+199.699412 186.780895 l
+200.43787 188.957512 l
+201.914788 194.359758 l
+203.391705 200.817127 l
+207.822458 221.343776 l
+209.299375 226.902946 l
+210.776293 231.246573 l
+211.514751 232.927087 l
+212.25321 234.285436 l
+212.991669 235.340324 l
+213.730128 236.121128 l
+214.468586 236.666534 l
+215.207045 237.02281 l
+216.683962 237.378798 l
+218.16088 237.630969 l
+218.899339 237.853073 l
+219.637797 238.202739 l
+220.376256 238.719022 l
+221.114715 239.432272 l
+221.853174 240.363038 l
+222.591632 241.5214 l
+224.06855 244.507799 l
+225.545467 248.263798 l
+228.499302 256.912735 l
+229.97622 261.033725 l
+231.453137 264.494194 l
+232.191596 265.872338 l
+232.930055 266.971973 l
+233.668513 267.769132 l
+234.406972 268.24742 l
+235.145431 268.398038 l
+235.88389 268.219498 l
+236.622348 267.717079 l
+237.360807 266.902034 l
+238.099266 265.790625 l
+238.837725 264.40303 l
+240.314642 260.892558 l
+241.791559 256.566179 l
+243.268477 251.610953 l
+245.483853 243.320696 l
+248.437688 231.095541 l
+251.391523 217.700766 l
+254.345358 203.254951 l
+259.514569 177.580518 l
+261.729945 167.865604 l
+263.206863 162.257981 l
+264.68378 157.487342 l
+266.160698 153.611485 l
+267.637615 150.625291 l
+269.114533 148.464112 l
+270.59145 147.014667 l
+272.068368 146.13146 l
+273.545285 145.656113 l
+275.022203 145.436792 l
+278.714496 145.256777 l
+283.883707 145.039259 l
+285.360625 145.175176 l
+286.837542 145.526986 l
+288.31446 146.148039 l
+289.791377 147.059478 l
+291.268295 148.239841 l
+293.483671 150.350882 l
+295.699047 152.483965 l
+297.175965 153.643309 l
+298.652882 154.391637 l
+299.391341 154.564312 l
+300.1298 154.582839 l
+300.868258 154.437046 l
+301.606717 154.121291 l
+302.345176 153.634958 l
+303.083635 152.982812 l
+304.560552 151.227948 l
+306.037469 149.004508 l
+309.729763 143.000189 l
+311.206681 141.187409 l
+311.945139 140.547739 l
+312.683598 140.122937 l
+313.422057 139.93391 l
+314.160516 139.995029 l
+314.898974 140.313502 l
+315.637433 140.889017 l
+316.375892 141.713635 l
+317.114351 142.771976 l
+318.591268 145.49408 l
+320.068185 148.807119 l
+323.760479 157.576437 l
+325.237397 160.459073 l
+326.714314 162.640267 l
+327.452773 163.434133 l
+328.191232 164.026345 l
+328.92969 164.422646 l
+329.668149 164.635064 l
+330.406608 164.681109 l
+331.145066 164.582739 l
+332.621984 164.055553 l
+334.83736 162.846168 l
+337.052736 161.689655 l
+338.529654 161.117536 l
+342.960406 159.733265 l
+344.437324 158.785927 l
+345.175782 158.093841 l
+345.914241 157.221089 l
+346.6527 156.145875 l
+347.391159 154.851326 l
+348.868076 151.566736 l
+350.344994 147.360975 l
+351.821911 142.34369 l
+354.037287 133.811449 l
+356.991122 122.408662 l
+358.46804 117.621033 l
+359.206498 115.633076 l
+359.944957 113.975194 l
+360.683416 112.685646 l
+361.421875 111.796433 l
+362.160333 111.332486 l
+362.898792 111.311028 l
+363.637251 111.741105 l
+364.37571 112.623313 l
+365.114168 113.949718 l
+365.852627 115.703978 l
+366.591086 117.861673 l
+368.068003 123.252597 l
+369.544921 129.789941 l
+372.498756 144.624476 l
+374.714132 155.545647 l
+376.191049 161.999512 l
+377.667967 167.480934 l
+379.144884 171.861836 l
+380.621802 175.146147 l
+382.098719 177.460022 l
+383.575637 179.026428 l
+385.052554 180.127417 l
+388.006389 182.087811 l
+389.483307 183.408142 l
+390.960224 185.118609 l
+392.437142 187.20881 l
+397.606353 195.231753 l
+399.08327 196.760365 l
+399.821729 197.255838 l
+400.560188 197.545864 l
+401.298646 197.61705 l
+402.037105 197.461451 l
+402.775564 197.076654 l
+403.514023 196.465643 l
+404.252481 195.636452 l
+405.729399 193.377589 l
+407.206316 190.441636 l
+408.683234 187.004319 l
+411.637069 179.330881 l
+417.544739 163.826764 l
+426.406243 141.472902 l
+428.62162 136.637973 l
+430.098537 133.945464 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.711657 l
+64.561463 295.42977 l
+65.299922 301.585972 l
+66.03838 306.276091 l
+66.776839 309.612023 l
+67.515298 311.719077 l
+68.253757 312.73296 l
+68.992215 312.796502 l
+69.730674 312.056241 l
+70.469133 310.658979 l
+71.207592 308.748434 l
+72.684509 303.928392 l
+75.638344 293.448649 l
+77.115261 289.072748 l
+78.592179 285.713263 l
+79.330638 284.436689 l
+80.069096 283.417312 l
+80.807555 282.635258 l
+81.546014 282.064249 l
+82.284473 281.673753 l
+83.76139 281.303048 l
+85.238308 281.267111 l
+88.930601 281.394197 l
+91.145977 281.18297 l
+93.361354 280.74648 l
+96.315189 279.914155 l
+98.530565 279.007129 l
+100.007482 278.163345 l
+101.4844 277.071192 l
+102.961317 275.730693 l
+107.39207 271.39026 l
+108.130528 270.924063 l
+108.868987 270.633881 l
+109.607446 270.560716 l
+110.345905 270.743378 l
+111.084363 271.216632 l
+111.822822 272.009364 l
+112.561281 273.14289 l
+113.299739 274.629456 l
+114.038198 276.471039 l
+115.515116 281.17125 l
+116.992033 287.033082 l
+119.207409 297.131021 l
+121.422786 307.173507 l
+122.899703 312.87825 l
+123.638162 315.24406 l
+124.376621 317.221992 l
+125.115079 318.779567 l
+125.853538 319.898108 l
+126.591997 320.573534 l
+127.330455 320.816569 l
+128.068914 320.652366 l
+128.807373 320.119542 l
+129.545832 319.268653 l
+131.022749 316.862105 l
+133.976584 311.236554 l
+134.715043 310.071593 l
+135.453502 309.12064 l
+136.19196 308.424195 l
+136.930419 308.009307 l
+137.668878 307.888446 l
+138.407336 308.058972 l
+139.145795 308.503201 l
+139.884254 309.189089 l
+141.361171 311.093817 l
+143.576548 314.313442 l
+144.315006 315.18658 l
+145.053465 315.833347 l
+145.791924 316.183433 l
+146.530383 316.173925 l
+147.268841 315.751602 l
+148.0073 314.874839 l
+148.745759 313.515073 l
+149.484218 311.657762 l
+150.222676 309.30284 l
+150.961135 306.464651 l
+152.438052 299.464042 l
+153.91497 291.026242 l
+156.868805 272.00879 l
+159.084181 258.257605 l
+160.561099 250.347495 l
+162.038016 243.871956 l
+163.514934 239.000396 l
+164.253392 237.167181 l
+164.991851 235.71319 l
+165.73031 234.608344 l
+166.468768 233.813273 l
+167.207227 233.280658 l
+167.945686 232.956776 l
+169.422603 232.698624 l
+170.899521 232.548011 l
+171.63798 232.361847 l
+172.376438 232.02808 l
+173.114897 231.498806 l
+173.853356 230.73386 l
+174.591815 229.702125 l
+175.330273 228.382594 l
+176.068732 226.765153 l
+177.545649 222.653095 l
+179.022567 217.512848 l
+181.237943 208.607418 l
+183.453319 199.733434 l
+184.930237 194.764985 l
+185.668696 192.766904 l
+186.407154 191.170144 l
+187.145613 190.022031 l
+187.884072 189.35947 l
+188.622531 189.207666 l
+189.360989 189.57921 l
+190.099448 190.473538 l
+190.837907 191.876811 l
+191.576365 193.762197 l
+192.314824 196.090561 l
+193.791742 201.864945 l
+196.007118 212.308227 l
+198.222494 223.032332 l
+199.699412 229.318855 l
+201.176329 234.326447 l
+201.914788 236.238173 l
+202.653246 237.717368 l
+203.391705 238.750548 l
+204.130164 239.336294 l
+204.868623 239.484991 l
+205.607081 239.218258 l
+206.34554 238.568102 l
+207.083999 237.575817 l
+207.822458 236.290686 l
+209.299375 233.070055 l
+212.991669 224.197298 l
+213.730128 222.786028 l
+214.468586 221.625285 l
+215.207045 220.75862 l
+215.945504 220.221796 l
+216.683962 220.042106 l
+217.422421 220.237886 l
+218.16088 220.818254 l
+218.899339 221.78306 l
+219.637797 223.12305 l
+220.376256 224.820241 l
+221.853174 229.17423 l
+223.330091 234.552487 l
+226.283926 246.817495 l
+228.499302 255.644608 l
+229.97622 260.608176 l
+231.453137 264.481023 l
+232.191596 265.943833 l
+232.930055 267.069735 l
+233.668513 267.851155 l
+234.406972 268.286833 l
+235.145431 268.381344 l
+235.88389 268.14446 l
+236.622348 267.590382 l
+237.360807 266.736883 l
+238.099266 265.60439 l
+239.576183 262.591751 l
+241.053101 258.73389 l
+242.530018 254.199287 l
+244.745394 246.416116 l
+246.960771 237.695834 l
+249.176147 228.150493 l
+252.129982 214.225209 l
+256.560734 191.697024 l
+259.514569 177.184699 l
+261.729945 167.652678 l
+263.206863 162.273278 l
+264.68378 157.812424 l
+266.160698 154.31886 l
+267.637615 151.771997 l
+268.376074 150.828556 l
+269.114533 150.084086 l
+269.852991 149.518767 l
+270.59145 149.110203 l
+272.068368 148.664773 l
+273.545285 148.542664 l
+276.49912 148.489493 l
+277.976038 148.255777 l
+279.452955 147.775211 l
+280.929872 147.051523 l
+285.360625 144.436691 l
+286.837542 143.975958 l
+287.576001 143.926344 l
+288.31446 144.022896 l
+289.052919 144.280237 l
+289.791377 144.708207 l
+290.529836 145.311111 l
+291.268295 146.087125 l
+292.745212 148.118372 l
+294.22213 150.655469 l
+297.914423 157.430135 l
+299.391341 159.417832 l
+300.1298 160.089234 l
+300.868258 160.501527 l
+301.606717 160.63054 l
+302.345176 160.460869 l
+303.083635 159.986914 l
+303.822093 159.213583 l
+304.560552 158.156617 l
+306.037469 155.307996 l
+307.514387 151.769797 l
+310.468222 144.501613 l
+311.206681 143.022097 l
+311.945139 141.79886 l
+312.683598 140.881324 l
+313.422057 140.308998 l
+314.160516 140.109722 l
+314.898974 140.298321 l
+315.637433 140.875744 l
+316.375892 141.828737 l
+317.114351 143.130049 l
+318.591268 146.603871 l
+320.806644 153.06894 l
+322.283562 157.351312 l
+323.760479 160.904634 l
+324.498938 162.24325 l
+325.237397 163.221214 l
+325.975855 163.802635 l
+326.714314 163.965789 l
+327.452773 163.70391 l
+328.191232 163.025402 l
+328.92969 161.953463 l
+329.668149 160.525142 l
+331.145066 156.807569 l
+335.575819 143.770605 l
+336.314278 142.082072 l
+337.052736 140.69345 l
+337.791195 139.643663 l
+338.529654 138.958941 l
+339.268113 138.652114 l
+340.006571 138.722414 l
+340.74503 139.155758 l
+341.483489 139.925496 l
+342.221948 140.993569 l
+343.698865 143.824846 l
+347.391159 152.039284 l
+348.129617 153.352642 l
+348.868076 154.417761 l
+349.606535 155.187927 l
+350.344994 155.625116 l
+351.083452 155.700831 l
+351.821911 155.396633 l
+352.56037 154.704366 l
+353.298829 153.626084 l
+354.037287 152.173724 l
+354.775746 150.368531 l
+356.252664 145.826344 l
+357.729581 140.322313 l
+362.898792 119.690771 l
+364.37571 115.241368 l
+365.114168 113.500363 l
+365.852627 112.129973 l
+366.591086 111.15889 l
+367.329545 110.609447 l
+368.068003 110.497394 l
+368.806462 110.831783 l
+369.544921 111.614942 l
+370.283379 112.842556 l
+371.021838 114.503835 l
+371.760297 116.581768 l
+373.237214 121.890564 l
+374.714132 128.523276 l
+376.191049 136.164227 l
+379.144884 152.98684 l
+381.360261 165.428062 l
+382.837178 172.972593 l
+384.314095 179.594034 l
+385.791013 185.110381 l
+387.26793 189.438986 l
+388.744848 192.599927 l
+389.483307 193.775257 l
+390.221765 194.70843 l
+390.960224 195.425611 l
+391.698683 195.955979 l
+393.1756 196.581293 l
+394.652518 196.834006 l
+399.821729 197.317992 l
+401.298646 197.472899 l
+402.775564 197.384663 l
+403.514023 197.165982 l
+404.252481 196.780929 l
+404.99094 196.191172 l
+405.729399 195.359669 l
+406.467858 194.252335 l
+407.206316 192.839651 l
+407.944775 191.098166 l
+408.683234 189.01182 l
+410.160151 183.783512 l
+411.637069 177.208187 l
+413.113986 169.495453 l
+416.067821 152.184637 l
+418.283197 139.524459 l
+419.760115 132.218988 l
+421.237032 126.337376 l
+421.975491 124.03181 l
+422.71395 122.185141 l
+423.452408 120.81128 l
+424.190867 119.913861 l
+424.929326 119.486466 l
+425.667785 119.513146 l
+426.406243 119.969214 l
+427.144702 120.82226 l
+427.883161 122.033348 l
+428.62162 123.558343 l
+430.098537 127.356014 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 288.088639 l
+64.561463 296.157227 l
+65.299922 302.626131 l
+66.03838 307.580424 l
+66.776839 311.122205 l
+67.515298 313.368388 l
+68.253757 314.448118 l
+68.992215 314.499896 l
+69.730674 313.668504 l
+70.469133 312.101835 l
+71.207592 309.947722 l
+72.684509 304.449952 l
+76.376803 289.520298 l
+77.85372 284.987863 l
+78.592179 283.244663 l
+79.330638 281.876156 l
+80.069096 280.884694 l
+80.807555 280.260464 l
+81.546014 279.983052 l
+82.284473 280.023142 l
+83.022931 280.344295 l
+83.76139 280.904748 l
+85.238308 282.560292 l
+89.66906 288.511577 l
+91.145977 289.801782 l
+91.884436 290.198358 l
+92.622895 290.411092 l
+93.361354 290.432675 l
+94.099812 290.260567 l
+94.838271 289.896704 l
+95.57673 289.347161 l
+96.315189 288.621799 l
+97.792106 286.699807 l
+99.269024 284.271708 l
+101.4844 280.080793 l
+103.699776 275.875009 l
+105.176693 273.448057 l
+106.653611 271.592016 l
+107.39207 270.945745 l
+108.130528 270.519933 l
+108.868987 270.336013 l
+109.607446 270.412384 l
+110.345905 270.763911 l
+111.084363 271.40145 l
+111.822822 272.331418 l
+112.561281 273.555426 l
+113.299739 275.069979 l
+114.776657 278.930133 l
+116.253574 283.777002 l
+117.730492 289.393225 l
+123.638162 313.153139 l
+125.115079 317.649861 l
+125.853538 319.466939 l
+126.591997 320.960899 l
+127.330455 322.112617 l
+128.068914 322.909591 l
+128.807373 323.346251 l
+129.545832 323.424091 l
+130.28429 323.151644 l
+131.022749 322.544287 l
+131.761208 321.623875 l
+132.499667 320.418226 l
+133.976584 317.288093 l
+135.453502 313.466674 l
+139.884254 301.350845 l
+141.361171 298.121066 l
+142.838089 295.613122 l
+144.315006 293.841936 l
+145.791924 292.68767 l
+148.0073 291.544469 l
+149.484218 290.641769 l
+150.222676 289.992619 l
+150.961135 289.142439 l
+151.699594 288.043194 l
+152.438052 286.652248 l
+153.176511 284.934213 l
+153.91497 282.862622 l
+155.391887 277.605837 l
+156.868805 270.894998 l
+158.345722 262.940896 l
+161.299557 245.03665 l
+163.514934 232.17281 l
+164.991851 224.99615 l
+166.468768 219.481274 l
+167.207227 217.432052 l
+167.945686 215.870302 l
+168.684145 214.787388 l
+169.422603 214.158612 l
+170.161062 213.943977 l
+170.899521 214.089579 l
+171.63798 214.529559 l
+173.114897 215.984595 l
+174.591815 217.645877 l
+175.330273 218.343259 l
+176.068732 218.848617 l
+176.807191 219.095807 l
+177.545649 219.030985 l
+178.284108 218.614838 l
+179.022567 217.824254 l
+179.761026 216.653354 l
+180.499484 215.11386 l
+181.976402 211.061346 l
+183.453319 206.083602 l
+185.668696 198.2529 l
+187.145613 193.842245 l
+187.884072 192.142581 l
+188.622531 190.880081 l
+189.360989 190.115156 l
+190.099448 189.893849 l
+190.837907 190.246222 l
+191.576365 191.185324 l
+192.314824 192.706771 l
+193.053283 194.788921 l
+193.791742 197.393638 l
+195.268659 203.944014 l
+196.745577 211.783523 l
+200.43787 232.23981 l
+201.914788 238.856736 l
+202.653246 241.528616 l
+203.391705 243.708161 l
+204.130164 245.361428 l
+204.868623 246.468907 l
+205.607081 247.025739 l
+206.34554 247.041535 l
+207.083999 246.539836 l
+207.822458 245.557222 l
+208.560916 244.142122 l
+209.299375 242.353361 l
+210.776293 237.931879 l
+214.468586 225.653396 l
+215.945504 221.913493 l
+216.683962 220.567342 l
+217.422421 219.636881 l
+218.16088 219.15849 l
+218.899339 219.156735 l
+219.637797 219.643868 l
+220.376256 220.619637 l
+221.114715 222.071421 l
+221.853174 223.97468 l
+222.591632 226.293706 l
+224.06855 231.986912 l
+226.283926 242.245296 l
+229.237761 256.16297 l
+230.714678 261.984487 l
+232.191596 266.458909 l
+232.930055 268.097857 l
+233.668513 269.307084 l
+234.406972 270.075447 l
+235.145431 270.401147 l
+235.88389 270.291185 l
+236.622348 269.760577 l
+237.360807 268.831373 l
+238.099266 267.531515 l
+238.837725 265.893582 l
+240.314642 261.749063 l
+241.791559 256.701078 l
+244.006936 248.070936 l
+249.914606 223.329858 l
+254.345358 204.228054 l
+257.299193 190.551599 l
+263.945322 158.905376 l
+265.422239 152.849575 l
+266.899156 147.616307 l
+268.376074 143.384949 l
+269.114533 141.684686 l
+269.852991 140.272985 l
+270.59145 139.151763 l
+271.329909 138.317182 l
+272.068368 137.759598 l
+272.806826 137.463701 l
+273.545285 137.408853 l
+274.283744 137.569632 l
+275.022203 137.916557 l
+276.49912 139.036184 l
+281.668331 143.885073 l
+283.145249 144.702832 l
+284.622166 145.153478 l
+286.837542 145.39413 l
+288.31446 145.558227 l
+289.791377 146.002414 l
+290.529836 146.398271 l
+291.268295 146.938647 l
+292.006754 147.637546 l
+293.483671 149.529116 l
+294.960588 152.024894 l
+297.175965 156.463579 l
+299.391341 160.733117 l
+300.1298 161.887547 l
+300.868258 162.826799 l
+301.606717 163.509023 l
+302.345176 163.899683 l
+303.083635 163.973332 l
+303.822093 163.715059 l
+304.560552 163.12153 l
+305.299011 162.201572 l
+306.037469 160.976242 l
+307.514387 157.751682 l
+309.729763 151.764321 l
+311.206681 147.756179 l
+312.683598 144.357846 l
+313.422057 143.03316 l
+314.160516 142.018555 l
+314.898974 141.345026 l
+315.637433 141.03042 l
+316.375892 141.07863 l
+317.114351 141.479381 l
+317.852809 142.208589 l
+318.591268 143.229307 l
+320.068185 145.942534 l
+323.760479 153.607594 l
+324.498938 154.753727 l
+325.237397 155.637861 l
+325.975855 156.22186 l
+326.714314 156.480261 l
+327.452773 156.401254 l
+328.191232 155.987084 l
+328.92969 155.253893 l
+329.668149 154.230979 l
+331.145066 151.49092 l
+335.575819 142.108764 l
+336.314278 141.05136 l
+337.052736 140.281675 l
+337.791195 139.832761 l
+338.529654 139.725408 l
+339.268113 139.967384 l
+340.006571 140.553175 l
+340.74503 141.46419 l
+341.483489 142.669444 l
+342.960406 145.783688 l
+346.6527 154.794492 l
+347.391159 156.252313 l
+348.129617 157.439093 l
+348.868076 158.29831 l
+349.606535 158.781892 l
+350.344994 158.851588 l
+351.083452 158.480048 l
+351.821911 157.651572 l
+352.56037 156.362542 l
+353.298829 154.62152 l
+354.037287 152.449036 l
+355.514205 146.94825 l
+356.991122 140.237364 l
+362.160333 115.174442 l
+363.637251 110.022526 l
+364.37571 108.107386 l
+365.114168 106.693478 l
+365.852627 105.813769 l
+366.591086 105.490324 l
+367.329545 105.73391 l
+368.068003 106.543877 l
+368.806462 107.908333 l
+369.544921 109.804608 l
+370.283379 112.199987 l
+371.760297 118.313151 l
+373.237214 125.828208 l
+375.452591 138.634142 l
+378.406426 155.915612 l
+379.883343 163.689253 l
+381.360261 170.510069 l
+382.837178 176.253813 l
+384.314095 180.91609 l
+385.791013 184.590669 l
+387.26793 187.437892 l
+388.744848 189.648639 l
+390.221765 191.409488 l
+391.698683 192.873974 l
+393.914059 194.720158 l
+396.129435 196.203896 l
+397.606353 196.916302 l
+399.08327 197.305372 l
+399.821729 197.34735 l
+400.560188 197.271483 l
+401.298646 197.066936 l
+402.037105 196.724406 l
+402.775564 196.236452 l
+403.514023 195.597729 l
+404.99094 193.857816 l
+406.467858 191.506848 l
+407.944775 188.580593 l
+409.421692 185.142316 l
+411.637069 179.208733 l
+414.590904 170.348029 l
+420.498574 152.156035 l
+422.71395 146.047232 l
+424.190867 142.406662 l
+425.667785 139.198546 l
+427.144702 136.489422 l
+428.62162 134.333809 l
+430.098537 132.769277 l
+430.836996 132.21467 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.691467 l
+64.561463 295.39088 l
+65.299922 301.530477 l
+66.03838 306.20665 l
+66.776839 309.531809 l
+67.515298 311.631692 l
+68.253757 312.64233 l
+68.992215 312.706754 l
+69.730674 311.97156 l
+70.469133 310.583452 l
+71.207592 308.685885 l
+72.684509 303.901413 l
+75.638344 293.510216 l
+77.115261 289.171867 l
+78.592179 285.834735 l
+79.330638 284.561563 l
+80.069096 283.539625 l
+80.807555 282.74873 l
+81.546014 282.162536 l
+82.284473 281.75071 l
+83.76139 281.321076 l
+85.238308 281.21066 l
+89.66906 281.090698 l
+92.622895 280.631837 l
+96.315189 279.786365 l
+98.530565 279.00422 l
+100.007482 278.22492 l
+101.4844 277.165418 l
+102.961317 275.817305 l
+107.39207 271.251966 l
+108.130528 270.73883 l
+108.868987 270.406485 l
+109.607446 270.298967 l
+110.345905 270.457918 l
+111.084363 270.920573 l
+111.822822 271.71778 l
+112.561281 272.872159 l
+113.299739 274.396498 l
+114.038198 276.292463 l
+115.515116 281.145489 l
+116.992033 287.200343 l
+119.945868 301.115793 l
+121.422786 307.795431 l
+122.899703 313.47311 l
+123.638162 315.773443 l
+124.376621 317.648771 l
+125.115079 319.0663 l
+125.853538 320.008374 l
+126.591997 320.473271 l
+127.330455 320.475376 l
+128.068914 320.04469 l
+128.807373 319.225709 l
+129.545832 318.075685 l
+131.022749 315.061275 l
+133.976584 308.386358 l
+134.715043 307.030122 l
+135.453502 305.924837 l
+136.19196 305.112939 l
+136.930419 304.621957 l
+137.668878 304.463389 l
+138.407336 304.632262 l
+139.145795 305.107356 l
+139.884254 305.852093 l
+141.361171 307.937025 l
+143.576548 311.498591 l
+144.315006 312.484744 l
+145.053465 313.238087 l
+145.791924 313.686515 l
+146.530383 313.76668 l
+147.268841 313.426306 l
+148.0073 312.626021 l
+148.745759 311.340657 l
+149.484218 309.559973 l
+150.222676 307.288789 l
+150.961135 304.546543 l
+152.438052 297.793341 l
+153.91497 289.699541 l
+159.82264 254.786981 l
+161.299557 247.847186 l
+162.776475 242.172787 l
+164.253392 237.769905 l
+165.73031 234.511748 l
+167.207227 232.176321 l
+168.684145 230.489926 l
+170.899521 228.561846 l
+173.114897 226.623276 l
+174.591815 225.021832 l
+176.068732 223.039371 l
+177.545649 220.613968 l
+179.022567 217.720415 l
+180.499484 214.363084 l
+182.714861 208.53571 l
+185.668696 199.728542 l
+188.622531 190.92413 l
+190.099448 187.150824 l
+191.576365 184.217867 l
+192.314824 183.1695 l
+193.053283 182.451632 l
+193.791742 182.098639 l
+194.5302 182.139579 l
+195.268659 182.596757 l
+196.007118 183.4844 l
+196.745577 184.807503 l
+197.484035 186.56092 l
+198.222494 188.728755 l
+199.699412 194.189141 l
+201.176329 200.846331 l
+206.34554 225.802711 l
+207.822458 231.011159 l
+208.560916 233.007672 l
+209.299375 234.562152 l
+210.037834 235.665236 l
+210.776293 236.322924 l
+211.514751 236.556539 l
+212.25321 236.402096 l
+212.991669 235.909126 l
+213.730128 235.138964 l
+215.207045 233.057994 l
+217.422421 229.800698 l
+218.16088 229.002705 l
+218.899339 228.469524 l
+219.637797 228.259868 l
+220.376256 228.420055 l
+221.114715 228.982348 l
+221.853174 229.963839 l
+222.591632 231.36592 l
+223.330091 233.174347 l
+224.807009 237.879572 l
+226.283926 243.691056 l
+229.97622 259.3145 l
+231.453137 264.412418 l
+232.191596 266.456913 l
+232.930055 268.106087 l
+233.668513 269.330029 l
+234.406972 270.110787 l
+235.145431 270.442211 l
+235.88389 270.329346 l
+236.622348 269.78743 l
+237.360807 268.840547 l
+238.099266 267.520026 l
+238.837725 265.862661 l
+240.314642 261.700645 l
+241.791559 256.687507 l
+244.006936 248.22634 l
+248.437688 230.075201 l
+252.129982 214.043685 l
+255.083817 200.150415 l
+260.991487 171.546798 l
+263.206863 162.228763 l
+264.68378 156.887338 l
+266.160698 152.344179 l
+267.637615 148.6212 l
+269.114533 145.688078 l
+270.59145 143.476335 l
+272.068368 141.897806 l
+273.545285 140.863284 l
+275.022203 140.297376 l
+276.49912 140.146598 l
+277.976038 140.379359 l
+279.452955 140.978281 l
+280.929872 141.927002 l
+282.40679 143.194839 l
+284.622166 145.556951 l
+288.31446 149.750534 l
+289.791377 151.060412 l
+291.268295 151.916544 l
+292.006754 152.133574 l
+292.745212 152.194399 l
+293.483671 152.092318 l
+294.22213 151.825062 l
+294.960588 151.395019 l
+295.699047 150.809277 l
+297.175965 149.221593 l
+298.652882 147.203356 l
+303.083635 140.565172 l
+304.560552 138.832639 l
+306.037469 137.59077 l
+306.775928 137.175663 l
+307.514387 136.901089 l
+308.252846 136.764648 l
+308.991304 136.760521 l
+309.729763 136.880045 l
+311.206681 137.445367 l
+312.683598 138.362046 l
+314.160516 139.534075 l
+316.375892 141.624238 l
+318.591268 144.060745 l
+320.068185 145.92889 l
+321.545103 148.06096 l
+323.02202 150.511282 l
+324.498938 153.302312 l
+326.714314 158.043149 l
+330.406608 166.301935 l
+331.883525 169.121027 l
+333.360443 171.317939 l
+334.098901 172.122674 l
+334.83736 172.707704 l
+335.575819 173.061779 l
+336.314278 173.179674 l
+337.052736 173.062497 l
+337.791195 172.717726 l
+338.529654 172.158984 l
+339.268113 171.405547 l
+340.74503 169.415291 l
+342.960406 165.678094 l
+345.914241 160.591449 l
+347.391159 158.421849 l
+348.868076 156.594962 l
+351.083452 154.35538 l
+353.298829 152.234649 l
+354.775746 150.547909 l
+356.252664 148.433184 l
+357.729581 145.789616 l
+359.206498 142.620277 l
+361.421875 137.172448 l
+363.637251 131.674195 l
+365.114168 128.547684 l
+365.852627 127.279862 l
+366.591086 126.263398 l
+367.329545 125.533484 l
+368.068003 125.119335 l
+368.806462 125.043194 l
+369.544921 125.319602 l
+370.283379 125.954941 l
+371.021838 126.947269 l
+371.760297 128.286453 l
+372.498756 129.954576 l
+373.975673 134.171281 l
+375.452591 139.329029 l
+377.667967 148.100306 l
+380.621802 159.94418 l
+382.837178 167.75957 l
+384.314095 172.181077 l
+385.791013 175.941721 l
+387.26793 179.104045 l
+388.744848 181.785758 l
+390.960224 185.226757 l
+396.867894 193.57103 l
+399.08327 196.39502 l
+400.560188 197.838132 l
+401.298646 198.346158 l
+402.037105 198.672405 l
+402.775564 198.787372 l
+403.514023 198.662739 l
+404.252481 198.272334 l
+404.99094 197.593069 l
+405.729399 196.605832 l
+406.467858 195.296312 l
+407.206316 193.655708 l
+407.944775 191.68132 l
+409.421692 186.753345 l
+410.89861 180.624978 l
+412.375527 173.515496 l
+415.329362 157.674597 l
+417.544739 145.960048 l
+419.021656 138.998627 l
+420.498574 133.124473 l
+421.975491 128.591533 l
+422.71395 126.878012 l
+423.452408 125.545294 l
+424.190867 124.593391 l
+424.929326 124.015307 l
+425.667785 123.797483 l
+426.406243 123.920407 l
+427.144702 124.35935 l
+427.883161 125.085215 l
+428.62162 126.065454 l
+430.098537 128.647366 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.591961 l
+64.561463 295.198484 l
+65.299922 301.254794 l
+66.03838 305.860163 l
+66.776839 309.129658 l
+67.515298 311.19134 l
+68.253757 312.18311 l
+68.992215 312.249309 l
+69.730674 311.537188 l
+70.469133 310.193372 l
+71.207592 308.360449 l
+72.684509 303.758711 l
+75.638344 293.849596 l
+77.115261 289.732546 l
+78.592179 286.542895 l
+80.069096 284.278282 l
+81.546014 282.781198 l
+83.022931 281.811186 l
+85.238308 280.802068 l
+87.453684 279.791657 l
+90.407519 278.140063 l
+92.622895 276.929383 l
+94.099812 276.301803 l
+95.57673 275.874018 l
+97.792106 275.552208 l
+100.745941 275.224253 l
+102.222858 274.845834 l
+103.699776 274.235972 l
+105.915152 272.991415 l
+107.39207 272.179836 l
+108.868987 271.691268 l
+109.607446 271.668285 l
+110.345905 271.847553 l
+111.084363 272.267599 l
+111.822822 272.962575 l
+112.561281 273.960367 l
+113.299739 275.280863 l
+114.038198 276.934489 l
+114.776657 278.921078 l
+116.253574 283.835615 l
+117.730492 289.795186 l
+122.899703 312.224338 l
+124.376621 316.828457 l
+125.115079 318.540209 l
+125.853538 319.815699 l
+126.591997 320.639634 l
+127.330455 321.010965 l
+128.068914 320.942952 l
+128.807373 320.462686 l
+129.545832 319.610074 l
+130.28429 318.436326 l
+131.761208 315.37478 l
+135.453502 306.873575 l
+136.19196 305.570116 l
+136.930419 304.522463 l
+137.668878 303.761993 l
+138.407336 303.306755 l
+139.145795 303.160841 l
+139.884254 303.314259 l
+140.622713 303.743311 l
+141.361171 304.411435 l
+142.838089 306.262453 l
+145.053465 309.349751 l
+145.791924 310.168402 l
+146.530383 310.757086 l
+147.268841 311.045472 l
+148.0073 310.969427 l
+148.745759 310.473042 l
+149.484218 309.510375 l
+150.222676 308.046908 l
+150.961135 306.060647 l
+151.699594 303.542863 l
+152.438052 300.49846 l
+153.91497 292.91714 l
+155.391887 283.619002 l
+157.607264 267.546769 l
+160.561099 245.553106 l
+162.038016 235.837163 l
+163.514934 227.745253 l
+164.253392 224.435499 l
+164.991851 221.658806 l
+165.73031 219.428946 l
+166.468768 217.744629 l
+167.207227 216.589383 l
+167.945686 215.931878 l
+168.684145 215.726693 l
+169.422603 215.915522 l
+170.161062 216.428791 l
+170.899521 217.187654 l
+173.853356 220.914185 l
+174.591815 221.568529 l
+175.330273 221.944237 l
+176.068732 221.971257 l
+176.807191 221.59133 l
+177.545649 220.759946 l
+178.284108 219.447875 l
+179.022567 217.642211 l
+179.761026 215.346888 l
+180.499484 212.582654 l
+181.976402 205.810548 l
+183.453319 197.793469 l
+187.145613 176.792378 l
+188.622531 169.975866 l
+189.360989 167.244394 l
+190.099448 165.048811 l
+190.837907 163.436294 l
+191.576365 162.439541 l
+192.314824 162.076159 l
+193.053283 162.348506 l
+193.791742 163.244005 l
+194.5302 164.735881 l
+195.268659 166.784294 l
+196.007118 169.337801 l
+197.484035 175.706991 l
+198.960953 183.270893 l
+203.391705 206.937409 l
+204.868623 213.37045 l
+206.34554 218.494889 l
+207.083999 220.526451 l
+207.822458 222.20413 l
+208.560916 223.540464 l
+209.299375 224.557275 l
+210.037834 225.284734 l
+210.776293 225.760242 l
+211.514751 226.027163 l
+212.991669 226.130024 l
+215.207045 225.985821 l
+215.945504 226.061668 l
+216.683962 226.275655 l
+217.422421 226.665877 l
+218.16088 227.263795 l
+218.899339 228.093381 l
+219.637797 229.170485 l
+220.376256 230.502437 l
+221.853174 233.917011 l
+223.330091 238.22631 l
+225.545467 245.838334 l
+228.499302 256.319016 l
+229.97622 260.858269 l
+231.453137 264.490068 l
+232.191596 265.888512 l
+232.930055 266.979563 l
+233.668513 267.749476 l
+234.406972 268.190966 l
+235.145431 268.302944 l
+235.88389 268.090065 l
+236.622348 267.562094 l
+237.360807 266.733139 l
+238.099266 265.620782 l
+238.837725 264.245148 l
+240.314642 260.791637 l
+241.791559 256.549482 l
+243.268477 251.681398 l
+245.483853 243.480679 l
+247.699229 234.431208 l
+250.653064 221.232833 l
+253.606899 206.913727 l
+259.514569 177.568654 l
+261.729945 167.878179 l
+263.206863 162.256275 l
+264.68378 157.436452 l
+266.160698 153.475104 l
+267.637615 150.373298 l
+269.114533 148.079363 l
+270.59145 146.4977 l
+272.068368 145.502222 l
+273.545285 144.952348 l
+275.022203 144.709303 l
+277.237579 144.659565 l
+283.145249 144.941263 l
+285.360625 145.250406 l
+286.837542 145.648324 l
+288.31446 146.261183 l
+289.791377 147.121716 l
+291.268295 148.234101 l
+293.483671 150.297601 l
+297.914423 154.715856 l
+299.391341 155.799686 l
+300.868258 156.462468 l
+301.606717 156.601611 l
+302.345176 156.599093 l
+303.083635 156.448564 l
+303.822093 156.147088 l
+304.560552 155.695375 l
+306.037469 154.362944 l
+307.514387 152.531824 l
+309.729763 149.158234 l
+312.683598 144.489824 l
+314.160516 142.546183 l
+315.637433 141.108081 l
+316.375892 140.622143 l
+317.114351 140.307949 l
+317.852809 140.172894 l
+318.591268 140.220264 l
+319.329727 140.449184 l
+320.068185 140.854672 l
+320.806644 141.427793 l
+322.283562 143.023025 l
+323.760479 145.095981 l
+326.714314 149.94063 l
+328.92969 153.392787 l
+330.406608 155.257503 l
+331.883525 156.605035 l
+332.621984 157.054309 l
+333.360443 157.344265 l
+334.098901 157.472008 l
+334.83736 157.438131 l
+335.575819 157.246628 l
+336.314278 156.904731 l
+337.791195 155.81333 l
+339.268113 154.275624 l
+341.483489 151.44606 l
+345.175782 146.609441 l
+346.6527 145.010924 l
+348.129617 143.725717 l
+349.606535 142.777398 l
+351.083452 142.14895 l
+352.56037 141.79022 l
+354.775746 141.59838 l
+365.852627 141.444186 l
+367.329545 141.736604 l
+368.806462 142.293173 l
+370.283379 143.164246 l
+371.760297 144.377773 l
+373.237214 145.936926 l
+374.714132 147.821479 l
+376.929508 151.169711 l
+379.144884 154.986582 l
+382.837178 161.941313 l
+387.26793 170.813413 l
+390.960224 178.72528 l
+397.606353 193.36448 l
+399.08327 196.004472 l
+400.560188 198.040855 l
+401.298646 198.763978 l
+402.037105 199.253526 l
+402.775564 199.482948 l
+403.514023 199.427503 l
+404.252481 199.065058 l
+404.99094 198.376881 l
+405.729399 197.348409 l
+406.467858 195.96995 l
+407.206316 194.237309 l
+407.944775 192.152291 l
+409.421692 186.964413 l
+410.89861 180.550826 l
+412.375527 173.158268 l
+416.067821 152.745265 l
+418.283197 141.266464 l
+419.760115 134.772584 l
+421.237032 129.56697 l
+421.975491 127.512911 l
+422.71395 125.845289 l
+423.452408 124.570182 l
+424.190867 123.686249 l
+424.929326 123.185018 l
+425.667785 123.051372 l
+426.406243 123.264183 l
+427.144702 123.797082 l
+427.883161 124.619345 l
+428.62162 125.696832 l
+430.098537 128.469798 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.354605 l
+64.561463 294.739973 l
+65.299922 300.598437 l
+66.03838 305.036096 l
+66.776839 308.174278 l
+67.515298 310.146464 l
+68.253757 311.094864 l
+68.992215 311.16676 l
+69.730674 310.510756 l
+70.469133 309.273059 l
+71.207592 307.593944 l
+72.684509 303.423857 l
+75.638344 294.638691 l
+77.115261 291.028928 l
+78.592179 288.169885 l
+80.069096 285.963074 l
+81.546014 284.180702 l
+84.499849 280.838167 l
+85.976766 278.899946 l
+88.192142 275.567642 l
+90.407519 272.149473 l
+91.884436 270.198161 l
+93.361354 268.771312 l
+94.099812 268.305423 l
+94.838271 268.018923 l
+95.57673 267.913186 l
+96.315189 267.981768 l
+97.053647 268.210678 l
+98.530565 269.060427 l
+100.745941 270.862669 l
+102.222858 272.03185 l
+103.699776 272.918408 l
+105.176693 273.412809 l
+106.653611 273.542287 l
+109.607446 273.505877 l
+110.345905 273.666813 l
+111.084363 273.987548 l
+111.822822 274.512511 l
+112.561281 275.281572 l
+113.299739 276.327844 l
+114.038198 277.675727 l
+114.776657 279.339291 l
+116.253574 283.611376 l
+117.730492 289.01693 l
+119.945868 298.515627 l
+122.161244 308.172246 l
+123.638162 313.756861 l
+125.115079 318.074939 l
+125.853538 319.645479 l
+126.591997 320.787033 l
+127.330455 321.489034 l
+128.068914 321.754958 l
+128.807373 321.602097 l
+129.545832 321.060786 l
+130.28429 320.173109 l
+131.022749 318.991162 l
+132.499667 315.98986 l
+135.453502 309.315129 l
+136.930419 306.630342 l
+137.668878 305.612081 l
+138.407336 304.842886 l
+139.145795 304.331808 l
+139.884254 304.075016 l
+140.622713 304.05608 l
+141.361171 304.246709 l
+142.838089 305.09151 l
+145.053465 306.696844 l
+145.791924 307.072379 l
+146.530383 307.261483 l
+147.268841 307.204128 l
+148.0073 306.84579 l
+148.745759 306.139229 l
+149.484218 305.046012 l
+150.222676 303.53773 l
+150.961135 301.596896 l
+151.699594 299.217486 l
+153.176511 293.177056 l
+154.653429 285.596813 l
+156.130346 276.819354 l
+162.038016 239.861824 l
+163.514934 232.734517 l
+164.991851 227.188955 l
+165.73031 225.048485 l
+166.468768 223.327491 l
+167.207227 222.010108 l
+167.945686 221.069592 l
+168.684145 220.469211 l
+169.422603 220.163453 l
+170.161062 220.099549 l
+170.899521 220.219249 l
+174.591815 221.410229 l
+175.330273 221.365056 l
+176.068732 221.11924 l
+176.807191 220.645679 l
+177.545649 219.928861 l
+178.284108 218.965541 l
+179.022567 217.764971 l
+180.499484 214.749592 l
+184.930237 204.239373 l
+185.668696 202.912339 l
+186.407154 201.868057 l
+187.145613 201.15454 l
+187.884072 200.809815 l
+188.622531 200.860283 l
+189.360989 201.319528 l
+190.099448 202.187631 l
+190.837907 203.451003 l
+191.576365 205.082763 l
+193.053283 209.28337 l
+194.5302 214.354608 l
+197.484035 224.9001 l
+198.960953 229.277126 l
+199.699412 231.046201 l
+200.43787 232.487214 l
+201.176329 233.57915 l
+201.914788 234.313971 l
+202.653246 234.696638 l
+203.391705 234.74464 l
+204.130164 234.487058 l
+204.868623 233.963222 l
+205.607081 233.221013 l
+207.083999 231.303795 l
+209.299375 228.249202 l
+210.037834 227.418116 l
+210.776293 226.766444 l
+211.514751 226.335502 l
+212.25321 226.158082 l
+212.991669 226.257699 l
+213.730128 226.648215 l
+214.468586 227.33383 l
+215.207045 228.309421 l
+215.945504 229.561203 l
+217.422421 232.800661 l
+218.899339 236.808888 l
+221.853174 245.894124 l
+224.06855 252.4396 l
+225.545467 256.22107 l
+227.022385 259.3664 l
+228.499302 261.811331 l
+229.97622 263.551408 l
+230.714678 264.167419 l
+231.453137 264.622732 l
+232.191596 264.924616 l
+232.930055 265.0802 l
+233.668513 265.095919 l
+234.406972 264.977047 l
+235.145431 264.727332 l
+235.88389 264.348736 l
+237.360807 263.203088 l
+238.837725 261.517407 l
+240.314642 259.242258 l
+241.791559 256.310788 l
+243.268477 252.651899 l
+244.745394 248.205383 l
+246.222312 242.937039 l
+247.699229 236.851961 l
+249.176147 230.004368 l
+251.391523 218.555354 l
+258.77611 178.677701 l
+260.253028 172.223058 l
+261.729945 166.745763 l
+263.206863 162.333846 l
+264.68378 158.99689 l
+265.422239 157.712853 l
+266.160698 156.665855 l
+266.899156 155.836308 l
+267.637615 155.201143 l
+268.376074 154.734449 l
+269.852991 154.192964 l
+271.329909 153.976098 l
+273.545285 153.75973 l
+275.022203 153.40914 l
+276.49912 152.742274 l
+277.976038 151.707537 l
+279.452955 150.328183 l
+281.668331 147.836309 l
+283.883707 145.346936 l
+285.360625 144.034293 l
+286.099084 143.560791 l
+286.837542 143.240547 l
+287.576001 143.093476 l
+288.31446 143.135667 l
+289.052919 143.378694 l
+289.791377 143.829028 l
+290.529836 144.487576 l
+291.268295 145.34936 l
+292.745212 147.632522 l
+294.22213 150.519445 l
+298.652882 160.069862 l
+300.1298 162.452699 l
+300.868258 163.317639 l
+301.606717 163.925213 l
+302.345176 164.253565 l
+303.083635 164.28826 l
+303.822093 164.022946 l
+304.560552 163.45975 l
+305.299011 162.609418 l
+306.037469 161.491157 l
+307.514387 158.567065 l
+308.991304 154.986756 l
+311.945139 147.408662 l
+313.422057 144.21884 l
+314.160516 142.929152 l
+314.898974 141.8872 l
+315.637433 141.116635 l
+316.375892 140.632633 l
+317.114351 140.441545 l
+317.852809 140.540861 l
+318.591268 140.919483 l
+319.329727 141.558302 l
+320.068185 142.431043 l
+321.545103 144.744041 l
+323.760479 149.032808 l
+325.975855 153.307153 l
+327.452773 155.673443 l
+328.92969 157.43737 l
+329.668149 158.06782 l
+330.406608 158.53032 l
+331.145066 158.832559 l
+331.883525 158.987852 l
+333.360443 158.93403 l
+334.83736 158.554012 l
+337.791195 157.652407 l
+339.268113 157.491241 l
+340.74503 157.665138 l
+342.221948 158.177672 l
+344.437324 159.369456 l
+345.914241 160.174911 l
+347.391159 160.698303 l
+348.129617 160.767805 l
+348.868076 160.663544 l
+349.606535 160.353595 l
+350.344994 159.809256 l
+351.083452 159.006155 l
+351.821911 157.92528 l
+352.56037 156.553901 l
+353.298829 154.886363 l
+354.775746 150.679075 l
+356.252664 145.418239 l
+358.46804 136.122975 l
+361.421875 123.256398 l
+362.898792 117.732476 l
+363.637251 115.416661 l
+364.37571 113.472629 l
+365.114168 111.948252 l
+365.852627 110.883375 l
+366.591086 110.30862 l
+367.329545 110.24445 l
+368.068003 110.700526 l
+368.806462 111.675387 l
+369.544921 113.156455 l
+370.283379 115.120396 l
+371.021838 117.533794 l
+372.498756 123.531136 l
+373.975673 130.723791 l
+379.883343 161.57802 l
+381.360261 167.750817 l
+382.837178 172.864988 l
+384.314095 176.931728 l
+385.791013 180.074969 l
+387.26793 182.496976 l
+388.744848 184.436953 l
+396.867894 194.087754 l
+398.344811 195.816736 l
+399.821729 197.212112 l
+400.560188 197.718232 l
+401.298646 198.061383 l
+402.037105 198.21669 l
+402.775564 198.161437 l
+403.514023 197.875748 l
+404.252481 197.343161 l
+404.99094 196.551124 l
+405.729399 195.491362 l
+406.467858 194.160154 l
+407.944775 190.69209 l
+409.421692 186.211318 l
+410.89861 180.853693 l
+413.113986 171.618351 l
+418.283197 149.054631 l
+419.760115 143.536969 l
+421.237032 138.82462 l
+422.71395 135.047087 l
+423.452408 133.532152 l
+424.190867 132.270918 l
+424.929326 131.261977 l
+425.667785 130.500358 l
+426.406243 129.977823 l
+427.144702 129.683211 l
+427.883161 129.60283 l
+428.62162 129.720877 l
+429.360078 130.019879 l
+430.098537 130.481135 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 288.214884 l
+64.561463 296.401312 l
+65.299922 302.975863 l
+66.03838 308.019958 l
+66.776839 311.632324 l
+67.515298 313.926932 l
+68.253757 315.030561 l
+68.992215 315.080051 l
+69.730674 314.21936 l
+70.469133 312.596484 l
+71.207592 310.360367 l
+72.684509 304.630864 l
+76.376803 288.942051 l
+77.85372 284.168915 l
+78.592179 282.347731 l
+79.330638 280.9385 l
+80.069096 279.949431 l
+80.807555 279.375543 l
+81.546014 279.200002 l
+82.284473 279.395629 l
+83.022931 279.926532 l
+83.76139 280.749798 l
+85.238308 283.076891 l
+87.453684 287.46952 l
+88.930601 290.382856 l
+90.407519 292.845846 l
+91.145977 293.813132 l
+91.884436 294.564452 l
+92.622895 295.077447 l
+93.361354 295.33599 l
+94.099812 295.330227 l
+94.838271 295.056527 l
+95.57673 294.517341 l
+96.315189 293.720981 l
+97.053647 292.681336 l
+98.530565 289.9535 l
+100.007482 286.542052 l
+105.176693 273.461491 l
+106.653611 270.763772 l
+107.39207 269.786388 l
+108.130528 269.100012 l
+108.868987 268.731591 l
+109.607446 268.702756 l
+110.345905 269.029194 l
+111.084363 269.720097 l
+111.822822 270.777731 l
+112.561281 272.197144 l
+113.299739 273.966015 l
+114.776657 278.466344 l
+116.253574 284.038293 l
+118.468951 293.646831 l
+121.422786 306.571328 l
+122.899703 312.117638 l
+124.376621 316.575841 l
+125.115079 318.319148 l
+125.853538 319.712769 l
+126.591997 320.747956 l
+127.330455 321.424618 l
+128.068914 321.751147 l
+128.807373 321.743971 l
+129.545832 321.426872 l
+130.28429 320.830057 l
+131.022749 319.989048 l
+132.499667 317.735372 l
+134.715043 313.568599 l
+136.930419 309.415544 l
+138.407336 307.051744 l
+139.884254 305.147021 l
+141.361171 303.691574 l
+142.838089 302.570907 l
+145.791924 300.488921 l
+147.268841 299.010457 l
+148.0073 298.050201 l
+148.745759 296.906606 l
+150.222676 293.987853 l
+151.699594 290.146457 l
+153.176511 285.372749 l
+154.653429 279.759799 l
+156.868805 270.200754 l
+160.561099 253.659356 l
+162.038016 247.750263 l
+163.514934 242.637722 l
+164.991851 238.467129 l
+166.468768 235.268561 l
+167.945686 232.949963 l
+169.422603 231.307267 l
+171.63798 229.466262 l
+173.114897 228.172891 l
+174.591815 226.477581 l
+176.068732 224.178813 l
+177.545649 221.210397 l
+179.022567 217.665753 l
+182.714861 208.249301 l
+184.191778 205.399934 l
+184.930237 204.401264 l
+185.668696 203.750928 l
+186.407154 203.486138 l
+187.145613 203.632868 l
+187.884072 204.204299 l
+188.622531 205.199725 l
+189.360989 206.604009 l
+190.099448 208.387613 l
+191.576365 212.906985 l
+193.791742 221.080851 l
+196.007118 229.018712 l
+197.484035 233.131452 l
+198.222494 234.64665 l
+198.960953 235.747105 l
+199.699412 236.411942 l
+200.43787 236.63724 l
+201.176329 236.436321 l
+201.914788 235.83934 l
+202.653246 234.892202 l
+203.391705 233.654827 l
+204.868623 230.60487 l
+207.083999 225.867493 l
+207.822458 224.592557 l
+208.560916 223.601846 l
+209.299375 222.96066 l
+210.037834 222.721383 l
+210.776293 222.921591 l
+211.514751 223.582782 l
+212.25321 224.709759 l
+212.991669 226.290687 l
+213.730128 228.297809 l
+215.207045 233.408575 l
+216.683962 239.565309 l
+220.376256 255.566237 l
+221.853174 260.717557 l
+222.591632 262.817551 l
+223.330091 264.565236 l
+224.06855 265.950215 l
+224.807009 266.974566 l
+225.545467 267.651976 l
+226.283926 268.00644 l
+227.022385 268.070587 l
+227.760844 267.88372 l
+228.499302 267.489678 l
+229.97622 266.264714 l
+234.406972 261.947266 l
+235.88389 260.893794 l
+239.576183 258.556676 l
+241.053101 257.096886 l
+241.791559 256.108971 l
+242.530018 254.90365 l
+243.268477 253.451687 l
+244.006936 251.729052 l
+245.483853 247.406728 l
+246.960771 241.876115 l
+248.437688 235.191447 l
+249.914606 227.515946 l
+252.129982 214.718515 l
+256.560734 188.6306 l
+258.037652 180.987691 l
+259.514569 174.290147 l
+260.991487 168.674631 l
+262.468404 164.189143 l
+263.945322 160.79547 l
+265.422239 158.379402 l
+266.160698 157.485509 l
+267.637615 156.197834 l
+269.114533 155.390635 l
+271.329909 154.598501 l
+273.545285 153.750658 l
+275.022203 152.945284 l
+276.49912 151.889778 l
+278.714496 149.898684 l
+282.40679 146.33334 l
+283.883707 145.22979 l
+285.360625 144.520033 l
+286.099084 144.34686 l
+286.837542 144.307758 l
+287.576001 144.408538 l
+288.31446 144.651613 l
+289.052919 145.035848 l
+290.529836 146.205325 l
+292.006754 147.837351 l
+294.22213 150.856514 l
+297.175965 154.993862 l
+298.652882 156.6646 l
+300.1298 157.829705 l
+300.868258 158.178929 l
+301.606717 158.355853 l
+302.345176 158.352725 l
+303.083635 158.165976 l
+303.822093 157.796384 l
+304.560552 157.249122 l
+306.037469 155.663734 l
+307.514387 153.533595 l
+309.729763 149.71668 l
+311.945139 145.815574 l
+313.422057 143.543717 l
+314.898974 141.764874 l
+315.637433 141.108395 l
+316.375892 140.625954 l
+317.114351 140.326907 l
+317.852809 140.21677 l
+318.591268 140.297301 l
+319.329727 140.566678 l
+320.068185 141.019788 l
+320.806644 141.648594 l
+322.283562 143.389131 l
+323.760479 145.6826 l
+325.237397 148.406128 l
+327.452773 153.02223 l
+333.360443 165.776699 l
+334.83736 168.50706 l
+336.314278 170.826164 l
+337.791195 172.595163 l
+338.529654 173.226601 l
+339.268113 173.663806 l
+340.006571 173.888065 l
+340.74503 173.881698 l
+341.483489 173.628694 l
+342.221948 173.115388 l
+342.960406 172.331143 l
+343.698865 171.269009 l
+344.437324 169.926325 l
+345.175782 168.305241 l
+346.6527 164.262833 l
+348.129617 159.26714 l
+350.344994 150.473472 l
+354.037287 135.038627 l
+355.514205 129.663486 l
+356.991122 125.25967 l
+357.729581 123.506483 l
+358.46804 122.086543 l
+359.206498 121.01762 l
+359.944957 120.310851 l
+360.683416 119.970646 l
+361.421875 119.994763 l
+362.160333 120.374566 l
+362.898792 121.095447 l
+363.637251 122.137386 l
+364.37571 123.475636 l
+365.852627 126.923167 l
+367.329545 131.176492 l
+369.544921 138.449289 l
+373.237214 150.808243 l
+375.452591 157.347505 l
+376.929508 161.151565 l
+378.406426 164.504931 l
+379.883343 167.454279 l
+382.098719 171.299431 l
+385.791013 176.98455 l
+389.483307 182.822833 l
+395.390976 192.557614 l
+396.867894 194.578542 l
+398.344811 196.188561 l
+399.08327 196.798682 l
+399.821729 197.258359 l
+400.560188 197.553524 l
+401.298646 197.671514 l
+402.037105 197.601331 l
+402.775564 197.333867 l
+403.514023 196.862108 l
+404.252481 196.181292 l
+404.99094 195.28903 l
+405.729399 194.185396 l
+407.206316 191.356841 l
+408.683234 187.746138 l
+410.160151 183.441904 l
+412.375527 175.961057 l
+416.067821 162.105612 l
+419.021656 151.367836 l
+420.498574 146.571439 l
+421.975491 142.33419 l
+423.452408 138.751588 l
+424.929326 135.884884 l
+426.406243 133.760406 l
+427.144702 132.975525 l
+427.883161 132.371126 l
+428.62162 131.941687 l
+429.360078 131.68012 l
+430.098537 131.577947 l
+430.836996 131.62549 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.412762 l
+64.561463 294.852428 l
+65.299922 300.759582 l
+66.03838 305.238641 l
+66.776839 308.409377 l
+67.515298 310.403913 l
+68.253757 311.363365 l
+68.992215 311.434245 l
+69.730674 310.764771 l
+70.469133 309.501193 l
+71.207592 307.784291 l
+72.684509 303.507341 l
+75.638344 294.44004 l
+77.115261 290.700638 l
+78.592179 287.75509 l
+80.069096 285.530234 l
+81.546014 283.818005 l
+86.715225 278.460877 l
+91.884436 272.239662 l
+93.361354 271.068598 l
+94.099812 270.683192 l
+94.838271 270.441693 l
+95.57673 270.343661 l
+96.315189 270.381794 l
+97.792106 270.805332 l
+100.007482 271.951234 l
+101.4844 272.724439 l
+102.961317 273.26535 l
+104.438235 273.457399 l
+105.915152 273.307163 l
+108.868987 272.681043 l
+109.607446 272.676093 l
+110.345905 272.822976 l
+111.084363 273.16779 l
+111.822822 273.753199 l
+112.561281 274.616125 l
+113.299739 275.785611 l
+114.038198 277.280959 l
+114.776657 279.11025 l
+116.253574 283.74119 l
+117.730492 289.492616 l
+120.684327 302.709679 l
+122.161244 309.060006 l
+123.638162 314.459589 l
+124.376621 316.647299 l
+125.115079 318.430465 l
+125.853538 319.777528 l
+126.591997 320.671153 l
+127.330455 321.108867 l
+128.068914 321.103095 l
+128.807373 320.680582 l
+129.545832 319.881228 l
+130.28429 318.756381 l
+131.761208 315.779482 l
+135.453502 307.352533 l
+136.930419 304.902024 l
+137.668878 304.040792 l
+138.407336 303.441186 l
+139.145795 303.100222 l
+139.884254 303.001481 l
+140.622713 303.116007 l
+141.361171 303.403713 l
+142.838089 304.293915 l
+144.315006 305.205699 l
+145.053465 305.512162 l
+145.791924 305.637707 l
+146.530383 305.527246 l
+147.268841 305.132903 l
+148.0073 304.415719 l
+148.745759 303.346955 l
+149.484218 301.908964 l
+150.222676 300.095601 l
+150.961135 297.912195 l
+152.438052 292.510702 l
+153.91497 285.94932 l
+156.130346 274.744433 l
+159.084181 259.497599 l
+160.561099 252.605926 l
+162.038016 246.558176 l
+163.514934 241.480209 l
+164.991851 237.38454 l
+166.468768 234.186638 l
+167.945686 231.730272 l
+169.422603 229.816591 l
+171.63798 227.498397 l
+173.853356 225.255782 l
+175.330273 223.538384 l
+176.807191 221.511702 l
+178.284108 219.104928 l
+179.761026 216.282081 l
+181.237943 213.040058 l
+183.453319 207.464601 l
+186.407154 199.129006 l
+189.360989 190.804313 l
+190.837907 187.139004 l
+192.314824 184.108809 l
+193.053283 182.902636 l
+193.791742 181.9372 l
+194.5302 181.235394 l
+195.268659 180.816636 l
+196.007118 180.696151 l
+196.745577 180.884338 l
+197.484035 181.386242 l
+198.222494 182.20117 l
+198.960953 183.322465 l
+199.699412 184.737471 l
+201.176329 188.36908 l
+202.653246 192.885392 l
+204.868623 200.702078 l
+208.560916 213.936693 l
+210.037834 218.546031 l
+211.514751 222.545324 l
+212.991669 225.925106 l
+214.468586 228.772357 l
+216.683962 232.414895 l
+219.637797 237.201674 l
+221.114715 239.97969 l
+222.591632 243.148185 l
+224.807009 248.590312 l
+229.237761 260.070784 l
+230.714678 263.219419 l
+232.191596 265.625581 l
+232.930055 266.489666 l
+233.668513 267.1031 l
+234.406972 267.452822 l
+235.145431 267.530283 l
+235.88389 267.331412 l
+236.622348 266.856419 l
+237.360807 266.109477 l
+238.099266 265.098287 l
+238.837725 263.83356 l
+240.314642 260.597894 l
+241.791559 256.525891 l
+243.268477 251.751302 l
+245.483853 243.547337 l
+247.699229 234.399492 l
+250.653064 221.139742 l
+254.345358 203.378498 l
+260.253028 174.678765 l
+262.468404 165.122914 l
+263.945322 159.528119 l
+265.422239 154.717577 l
+266.899156 150.795926 l
+268.376074 147.819717 l
+269.114533 146.687758 l
+269.852991 145.785984 l
+270.59145 145.103758 l
+271.329909 144.626382 l
+272.068368 144.335349 l
+272.806826 144.208718 l
+273.545285 144.221645 l
+275.022203 144.556293 l
+278.714496 145.871571 l
+280.191414 146.083664 l
+281.668331 145.955684 l
+283.145249 145.503908 l
+286.837542 143.907212 l
+287.576001 143.738893 l
+288.31446 143.697877 l
+289.052919 143.814878 l
+289.791377 144.116565 l
+290.529836 144.624024 l
+291.268295 145.35135 l
+292.006754 146.30448 l
+292.745212 147.480303 l
+294.22213 150.439463 l
+295.699047 154.01218 l
+298.652882 161.484982 l
+300.1298 164.449818 l
+300.868258 165.536505 l
+301.606717 166.295462 l
+302.345176 166.690212 l
+303.083635 166.695751 l
+303.822093 166.300041 l
+304.560552 165.50502 l
+305.299011 164.327088 l
+306.037469 162.79702 l
+307.514387 158.870844 l
+311.945139 145.292026 l
+312.683598 143.611933 l
+313.422057 142.293909 l
+314.160516 141.390125 l
+314.898974 140.938464 l
+315.637433 140.960932 l
+316.375892 141.462667 l
+317.114351 142.431601 l
+317.852809 143.838792 l
+318.591268 145.639415 l
+320.068185 150.172449 l
+324.498938 165.297337 l
+325.237397 167.143538 l
+325.975855 168.606885 l
+326.714314 169.642178 l
+327.452773 170.219533 l
+328.191232 170.325218 l
+328.92969 169.961868 l
+329.668149 169.148074 l
+330.406608 167.917403 l
+331.145066 166.316868 l
+332.621984 162.249217 l
+337.052736 148.443813 l
+337.791195 146.668493 l
+338.529654 145.19501 l
+339.268113 144.056726 l
+340.006571 143.274231 l
+340.74503 142.854994 l
+341.483489 142.793476 l
+342.221948 143.071671 l
+342.960406 143.660029 l
+343.698865 144.518723 l
+345.175782 146.845918 l
+348.868076 153.389437 l
+349.606535 154.325256 l
+350.344994 155.008134 l
+351.083452 155.395752 l
+351.821911 155.454498 l
+352.56037 155.160329 l
+353.298829 154.499369 l
+354.037287 153.468236 l
+354.775746 152.074088 l
+355.514205 150.334414 l
+356.991122 145.937076 l
+358.46804 140.599357 l
+362.898792 123.610088 l
+364.37571 119.334745 l
+365.114168 117.721405 l
+365.852627 116.517687 l
+366.591086 115.758597 l
+367.329545 115.470141 l
+368.068003 115.668792 l
+368.806462 116.361198 l
+369.544921 117.544154 l
+370.283379 119.204812 l
+371.021838 121.321147 l
+372.498756 126.791189 l
+373.975673 133.625572 l
+376.191049 145.519509 l
+379.883343 165.983488 l
+381.360261 173.24501 l
+382.837178 179.567169 l
+384.314095 184.816527 l
+385.791013 188.962366 l
+387.26793 192.063581 l
+388.744848 194.247831 l
+390.221765 195.686045 l
+391.698683 196.565504 l
+393.1756 197.064366 l
+394.652518 197.33006 l
+396.867894 197.496429 l
+399.08327 197.452524 l
+400.560188 197.228143 l
+402.037105 196.726556 l
+403.514023 195.813175 l
+404.252481 195.157813 l
+404.99094 194.347514 l
+406.467858 192.20426 l
+407.944775 189.293282 l
+409.421692 185.576221 l
+410.89861 181.077575 l
+412.375527 175.88877 l
+414.590904 167.164742 l
+419.021656 149.162288 l
+420.498574 143.904763 l
+421.975491 139.375501 l
+423.452408 135.717338 l
+424.929326 133.011092 l
+425.667785 132.022691 l
+426.406243 131.273898 l
+427.144702 130.757677 l
+427.883161 130.463884 l
+428.62162 130.379673 l
+429.360078 130.48993 l
+430.098537 130.777734 l
+430.836996 131.224826 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 288.182107 l
+64.561463 296.338783 l
+65.299922 302.887562 l
+66.03838 307.910722 l
+66.776839 311.507706 l
+67.515298 313.793014 l
+68.253757 314.893735 l
+68.992215 314.946769 l
+69.730674 314.095862 l
+70.469133 312.488518 l
+71.207592 310.272913 l
+72.684509 304.595055 l
+76.376803 289.030967 l
+77.85372 284.276781 l
+78.592179 282.454997 l
+79.330638 281.038536 l
+80.069096 280.036367 l
+80.807555 279.444873 l
+81.546014 279.24919 l
+82.284473 279.424694 l
+83.022931 279.938564 l
+83.76139 280.75138 l
+84.499849 281.818703 l
+85.976766 284.522958 l
+90.407519 293.617698 l
+91.884436 295.784674 l
+92.622895 296.546554 l
+93.361354 297.061297 l
+94.099812 297.310507 l
+94.838271 297.280923 l
+95.57673 296.964594 l
+96.315189 296.359038 l
+97.053647 295.467398 l
+97.792106 294.298586 l
+99.269024 291.194587 l
+100.745941 287.236866 l
+102.961317 280.342464 l
+105.176693 273.47733 l
+106.653611 269.678283 l
+107.39207 268.18838 l
+108.130528 267.044901 l
+108.868987 266.296862 l
+109.607446 265.986437 l
+110.345905 266.147299 l
+111.084363 266.803076 l
+111.822822 267.966001 l
+112.561281 269.635799 l
+113.299739 271.798905 l
+114.038198 274.428038 l
+115.515116 280.9071 l
+116.992033 288.591507 l
+120.684327 308.534534 l
+122.161244 314.779786 l
+122.899703 317.177818 l
+123.638162 319.003924 l
+124.376621 320.209931 l
+125.115079 320.764709 l
+125.853538 320.655425 l
+126.591997 319.888212 l
+127.330455 318.48819 l
+128.068914 316.498844 l
+128.807373 313.980754 l
+130.28429 307.674405 l
+135.453502 282.815954 l
+136.19196 280.241927 l
+136.930419 278.14476 l
+137.668878 276.565542 l
+138.407336 275.5271 l
+139.145795 275.033512 l
+139.884254 275.070272 l
+140.622713 275.605067 l
+141.361171 276.589145 l
+142.09963 277.959188 l
+143.576548 281.545349 l
+146.530383 289.548938 l
+147.268841 291.177293 l
+148.0073 292.485867 l
+148.745759 293.404616 l
+149.484218 293.875571 l
+150.222676 293.854304 l
+150.961135 293.310934 l
+151.699594 292.230675 l
+152.438052 290.613922 l
+153.176511 288.475888 l
+153.91497 285.84583 l
+155.391887 279.289641 l
+156.868805 271.408544 l
+162.038016 242.090884 l
+163.514934 235.573555 l
+164.991851 230.587062 l
+165.73031 228.704046 l
+166.468768 227.22127 l
+167.207227 226.117954 l
+167.945686 225.361499 l
+168.684145 224.908633 l
+169.422603 224.706913 l
+170.161062 224.69655 l
+173.853356 225.186109 l
+174.591815 224.940114 l
+175.330273 224.453618 l
+176.068732 223.691258 l
+176.807191 222.630137 l
+177.545649 221.260959 l
+178.284108 219.58868 l
+179.761026 215.42625 l
+181.976402 207.825687 l
+184.191778 200.230084 l
+185.668696 196.229339 l
+186.407154 194.775094 l
+187.145613 193.768456 l
+187.884072 193.257558 l
+188.622531 193.276476 l
+189.360989 193.843756 l
+190.099448 194.961491 l
+190.837907 196.614993 l
+191.576365 198.773068 l
+193.053283 204.401414 l
+194.5302 211.313568 l
+198.222494 229.55249 l
+199.699412 235.335325 l
+200.43787 237.604405 l
+201.176329 239.393749 l
+201.914788 240.673087 l
+202.653246 241.427661 l
+203.391705 241.658304 l
+204.130164 241.381008 l
+204.868623 240.626028 l
+205.607081 239.436559 l
+206.34554 237.86706 l
+207.822458 233.850171 l
+212.25321 220.208151 l
+212.991669 218.471886 l
+213.730128 217.050935 l
+214.468586 215.987503 l
+215.207045 215.31388 l
+215.945504 215.052129 l
+216.683962 215.214068 l
+217.422421 215.801514 l
+218.16088 216.806753 l
+218.899339 218.213207 l
+219.637797 219.996271 l
+221.114715 224.559446 l
+222.591632 230.176961 l
+224.807009 239.739525 l
+227.760844 252.491621 l
+229.237761 258.031689 l
+230.714678 262.612061 l
+231.453137 264.472018 l
+232.191596 266.017123 l
+232.930055 267.23242 l
+233.668513 268.107778 l
+234.406972 268.637781 l
+235.145431 268.821556 l
+235.88389 268.66254 l
+236.622348 268.168192 l
+237.360807 267.349657 l
+238.099266 266.221392 l
+238.837725 264.800749 l
+240.314642 261.163517 l
+241.791559 256.617183 l
+243.268477 251.356722 l
+245.483853 242.548953 l
+249.914606 223.549882 l
+256.560734 194.394698 l
+259.514569 180.518728 l
+267.637615 141.286245 l
+269.114533 135.657117 l
+270.59145 131.118955 l
+271.329909 129.325319 l
+272.068368 127.875464 l
+272.806826 126.782861 l
+273.545285 126.055006 l
+274.283744 125.693051 l
+275.022203 125.69162 l
+275.760661 126.038811 l
+276.49912 126.71638 l
+277.237579 127.700111 l
+277.976038 128.960344 l
+279.452955 132.168664 l
+280.929872 136.023874 l
+284.622166 146.192428 l
+286.099084 149.608521 l
+287.576001 152.260493 l
+288.31446 153.246046 l
+289.052919 153.986104 l
+289.791377 154.473219 l
+290.529836 154.70498 l
+291.268295 154.683793 l
+292.006754 154.416583 l
+292.745212 153.914428 l
+293.483671 153.192145 l
+294.22213 152.267849 l
+295.699047 149.899353 l
+297.175965 147.002059 l
+303.083635 134.530292 l
+304.560552 132.260629 l
+305.299011 131.378687 l
+306.037469 130.687828 l
+306.775928 130.201574 l
+307.514387 129.93047 l
+308.252846 129.881869 l
+308.991304 130.059725 l
+309.729763 130.464427 l
+310.468222 131.092678 l
+311.206681 131.937419 l
+312.683598 134.229366 l
+314.160516 137.210205 l
+316.375892 142.562635 l
+320.068185 151.880206 l
+321.545103 155.053459 l
+323.02202 157.624361 l
+324.498938 159.487282 l
+325.237397 160.141986 l
+325.975855 160.616596 l
+326.714314 160.920726 l
+327.452773 161.068597 l
+328.191232 161.078461 l
+329.668149 160.772736 l
+331.883525 159.874481 l
+334.098901 159.018085 l
+335.575819 158.693368 l
+337.052736 158.611105 l
+341.483489 158.79002 l
+342.221948 158.624723 l
+342.960406 158.325548 l
+343.698865 157.865093 l
+344.437324 157.219471 l
+345.175782 156.369538 l
+345.914241 155.301964 l
+347.391159 152.494672 l
+348.868076 148.834378 l
+350.344994 144.480137 l
+355.514205 128.326222 l
+356.991122 125.028257 l
+357.729581 123.818217 l
+358.46804 122.941759 l
+359.206498 122.420585 l
+359.944957 122.268535 l
+360.683416 122.491342 l
+361.421875 123.086654 l
+362.160333 124.044289 l
+362.898792 125.346735 l
+363.637251 126.969845 l
+365.114168 131.05363 l
+366.591086 136.005789 l
+369.544921 147.191322 l
+371.760297 155.464227 l
+373.237214 160.459521 l
+374.714132 164.863059 l
+376.191049 168.611453 l
+377.667967 171.712927 l
+379.144884 174.234857 l
+380.621802 176.287228 l
+382.098719 178.004251 l
+385.052554 180.982688 l
+388.006389 184.089078 l
+390.221765 186.773154 l
+396.129435 194.423569 l
+397.606353 195.903521 l
+399.08327 196.957314 l
+399.821729 197.286259 l
+400.560188 197.464995 l
+401.298646 197.481617 l
+402.037105 197.325908 l
+402.775564 196.989531 l
+403.514023 196.466171 l
+404.252481 195.751658 l
+404.99094 194.844035 l
+406.467858 192.452919 l
+407.944775 189.322138 l
+409.421692 185.51544 l
+410.89861 181.127607 l
+413.113986 173.726027 l
+419.760115 150.32853 l
+421.237032 145.842222 l
+422.71395 141.883067 l
+424.190867 138.532618 l
+425.667785 135.84456 l
+427.144702 133.843941 l
+427.883161 133.101568 l
+428.62162 132.527894 l
+429.360078 132.118543 l
+430.098537 131.867713 l
+430.836996 131.768307 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 288.241148 l
+64.561463 296.452375 l
+65.299922 303.049464 l
+66.03838 308.113044 l
+66.776839 311.741088 l
+67.515298 314.046875 l
+68.253757 315.156588 l
+68.992215 315.206598 l
+69.730674 314.340546 l
+70.469133 312.706295 l
+71.207592 310.452855 l
+72.684509 304.672268 l
+76.376803 288.801081 l
+77.85372 283.963158 l
+78.592179 282.118703 l
+79.330638 280.694979 l
+80.069096 279.702184 l
+80.807555 279.137227 l
+81.546014 278.985002 l
+82.284473 279.219827 l
+83.022931 279.807011 l
+83.76139 280.70449 l
+84.499849 281.864471 l
+85.976766 284.761821 l
+89.66906 292.829769 l
+91.145977 295.335561 l
+91.884436 296.271815 l
+92.622895 296.958678 l
+93.361354 297.374967 l
+94.099812 297.505766 l
+94.838271 297.342522 l
+95.57673 296.883065 l
+96.315189 296.131558 l
+97.053647 295.098382 l
+97.792106 293.799957 l
+99.269024 290.501748 l
+100.745941 286.47837 l
+105.176693 273.47096 l
+106.653611 270.140791 l
+107.39207 268.885837 l
+108.130528 267.961286 l
+108.868987 267.403499 l
+109.607446 267.242406 l
+110.345905 267.500471 l
+111.084363 268.191786 l
+111.822822 269.321305 l
+112.561281 270.884269 l
+113.299739 272.865865 l
+114.776657 277.975085 l
+116.253574 284.332576 l
+119.207409 298.876836 l
+120.684327 305.909744 l
+122.161244 311.999426 l
+122.899703 314.528843 l
+123.638162 316.644044 l
+124.376621 318.304775 l
+125.115079 319.482506 l
+125.853538 320.16134 l
+126.591997 320.338531 l
+127.330455 320.024603 l
+128.068914 319.243035 l
+128.807373 318.029537 l
+129.545832 316.430928 l
+131.022749 312.311979 l
+133.238125 304.86661 l
+135.453502 297.65087 l
+136.930419 293.829263 l
+137.668878 292.356418 l
+138.407336 291.213044 l
+139.145795 290.411889 l
+139.884254 289.952996 l
+140.622713 289.823837 l
+141.361171 289.999819 l
+142.09963 290.44516 l
+142.838089 291.114078 l
+144.315006 292.898616 l
+146.530383 295.713358 l
+147.268841 296.412663 l
+148.0073 296.881022 l
+148.745759 297.058054 l
+149.484218 296.890246 l
+150.222676 296.33251 l
+150.961135 295.349525 l
+151.699594 293.916806 l
+152.438052 292.021491 l
+153.176511 289.662825 l
+154.653429 283.61358 l
+156.130346 276.003151 l
+158.345722 262.582492 l
+161.299557 243.939782 l
+162.776475 235.667121 l
+164.253392 228.791033 l
+164.991851 225.99038 l
+165.73031 223.650898 l
+166.468768 221.782602 l
+167.207227 220.381095 l
+167.945686 219.427525 l
+168.684145 218.88901 l
+169.422603 218.719543 l
+170.161062 218.861347 l
+170.899521 219.246663 l
+172.376438 220.440142 l
+173.853356 221.647418 l
+174.591815 222.050727 l
+175.330273 222.219266 l
+176.068732 222.08714 l
+176.807191 221.599386 l
+177.545649 220.714005 l
+178.284108 219.403562 l
+179.022567 217.656279 l
+179.761026 215.476594 l
+181.237943 209.918177 l
+182.714861 203.07352 l
+187.145613 180.859212 l
+188.622531 175.202447 l
+189.360989 173.047153 l
+190.099448 171.410983 l
+190.837907 170.329775 l
+191.576365 169.824685 l
+192.314824 169.90186 l
+193.053283 170.552607 l
+193.791742 171.754042 l
+194.5302 173.470185 l
+195.268659 175.653428 l
+196.745577 181.183681 l
+198.222494 187.805076 l
+201.914788 205.301986 l
+203.391705 211.340514 l
+204.868623 216.311487 l
+206.34554 220.081304 l
+207.083999 221.517564 l
+207.822458 222.67399 l
+208.560916 223.574991 l
+209.299375 224.251634 l
+210.037834 224.740398 l
+211.514751 225.319212 l
+214.468586 226.110538 l
+215.207045 226.475682 l
+215.945504 226.978514 l
+216.683962 227.645727 l
+217.422421 228.49789 l
+218.16088 229.548978 l
+219.637797 232.269433 l
+221.114715 235.781502 l
+222.591632 239.956405 l
+225.545467 249.376999 l
+227.760844 256.240496 l
+229.237761 260.174893 l
+230.714678 263.318958 l
+231.453137 264.541056 l
+232.191596 265.510996 l
+232.930055 266.22084 l
+233.668513 266.667427 l
+234.406972 266.85201 l
+235.145431 266.779737 l
+235.88389 266.459009 l
+236.622348 265.90074 l
+237.360807 265.117559 l
+238.099266 264.12299 l
+239.576183 261.553537 l
+241.053101 258.289891 l
+242.530018 254.401849 l
+244.006936 249.92277 l
+245.483853 244.852073 l
+246.960771 239.168531 l
+248.437688 232.851736 l
+250.653064 222.214438 l
+252.868441 210.421444 l
+258.037652 182.232281 l
+259.514569 175.26206 l
+260.991487 169.252448 l
+262.468404 164.354833 l
+263.945322 160.612925 l
+264.68378 159.157538 l
+265.422239 157.955967 l
+266.160698 156.983307 l
+266.899156 156.209834 l
+268.376074 155.124808 l
+269.852991 154.41575 l
+272.068368 153.469892 l
+273.545285 152.626532 l
+275.022203 151.502957 l
+277.237579 149.373431 l
+279.452955 147.146353 l
+280.929872 145.943696 l
+281.668331 145.501339 l
+282.40679 145.191015 l
+283.145249 145.026116 l
+283.883707 145.014063 l
+284.622166 145.155748 l
+285.360625 145.445288 l
+286.837542 146.411369 l
+288.31446 147.740783 l
+290.529836 149.87379 l
+292.006754 150.990308 l
+292.745212 151.363787 l
+293.483671 151.582101 l
+294.22213 151.628569 l
+294.960588 151.493269 l
+295.699047 151.173463 l
+296.437506 150.673698 l
+297.175965 150.005579 l
+298.652882 148.242517 l
+300.868258 144.950392 l
+303.083635 141.672614 l
+304.560552 139.90635 l
+306.037469 138.673248 l
+306.775928 138.281303 l
+307.514387 138.039837 l
+308.252846 137.941996 l
+308.991304 137.975699 l
+310.468222 138.368636 l
+311.945139 139.054643 l
+315.637433 140.959076 l
+317.852809 141.743094 l
+321.545103 142.813791 l
+323.02202 143.53469 l
+324.498938 144.612054 l
+325.975855 146.101194 l
+327.452773 147.974303 l
+330.406608 152.341093 l
+331.883525 154.421106 l
+333.360443 156.132199 l
+334.098901 156.791117 l
+334.83736 157.29736 l
+335.575819 157.642391 l
+336.314278 157.824516 l
+337.052736 157.849083 l
+337.791195 157.728308 l
+339.268113 157.130273 l
+341.483489 155.754152 l
+342.960406 154.873852 l
+344.437324 154.265494 l
+345.914241 154.032025 l
+347.391159 154.140118 l
+349.606535 154.508396 l
+350.344994 154.524106 l
+351.083452 154.403994 l
+351.821911 154.096358 l
+352.56037 153.551593 l
+353.298829 152.724936 l
+354.037287 151.579164 l
+354.775746 150.087103 l
+355.514205 148.233836 l
+356.991122 143.455369 l
+358.46804 137.422887 l
+363.637251 114.317044 l
+364.37571 112.01755 l
+365.114168 110.253787 l
+365.852627 109.099965 l
+366.591086 108.614439 l
+367.329545 108.837154 l
+368.068003 109.78775 l
+368.806462 111.464436 l
+369.544921 113.843672 l
+370.283379 116.880706 l
+371.760297 124.652077 l
+373.237214 134.067091 l
+376.929508 158.856063 l
+378.406426 166.992294 l
+379.144884 170.353432 l
+379.883343 173.186542 l
+380.621802 175.474647 l
+381.360261 177.221351 l
+382.098719 178.449988 l
+382.837178 179.201996 l
+383.575637 179.534612 l
+384.314095 179.51798 l
+385.052554 179.231823 l
+386.529472 178.195812 l
+388.006389 177.115978 l
+388.744848 176.756229 l
+389.483307 176.602645 l
+390.221765 176.70365 l
+390.960224 177.092728 l
+391.698683 177.787507 l
+392.437142 178.789517 l
+393.1756 180.084632 l
+394.652518 183.426373 l
+396.867894 189.54485 l
+398.344811 193.603495 l
+399.821729 197.014189 l
+400.560188 198.327472 l
+401.298646 199.315732 l
+402.037105 199.943823 l
+402.775564 200.187775 l
+403.514023 200.035138 l
+404.252481 199.48487 l
+404.99094 198.546775 l
+405.729399 197.240568 l
+406.467858 195.594599 l
+407.944775 191.430718 l
+409.421692 186.393537 l
+416.067821 161.902721 l
+418.283197 155.259431 l
+420.498574 149.618766 l
+422.71395 144.774332 l
+424.929326 140.541441 l
+427.144702 136.876298 l
+428.62162 134.800948 l
+430.098537 133.0903 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+2 setlinewidth
+gsave
+44.66 84.53 405.34 250.27 rectclip
+63.084545 278.354085 m
+63.823004 287.838101 l
+64.561463 295.673926 l
+65.299922 301.935324 l
+66.03838 306.714498 l
+66.776839 310.120029 l
+67.515298 312.274365 l
+68.253757 313.310954 l
+68.992215 313.371106 l
+69.730674 312.600689 l
+70.469133 311.146783 l
+71.207592 309.154396 l
+72.684509 304.105432 l
+75.638344 293.033234 l
+77.115261 288.392074 l
+78.592179 284.86159 l
+79.330638 283.550823 l
+80.069096 282.538454 l
+80.807555 281.808478 l
+81.546014 281.337131 l
+82.284473 281.094876 l
+83.022931 281.048342 l
+83.76139 281.162164 l
+85.238308 281.729125 l
+89.66906 284.020444 l
+91.145977 284.456916 l
+92.622895 284.604577 l
+94.099812 284.440639 l
+95.57673 283.953335 l
+97.053647 283.132116 l
+98.530565 281.967836 l
+100.007482 280.462974 l
+101.4844 278.64903 l
+104.438235 274.477781 l
+105.915152 272.47731 l
+107.39207 270.877599 l
+108.130528 270.323917 l
+108.868987 269.986711 l
+109.607446 269.903556 l
+110.345905 270.108809 l
+111.084363 270.632018 l
+111.822822 271.496385 l
+112.561281 272.717358 l
+113.299739 274.301414 l
+114.038198 276.245111 l
+115.515116 281.144687 l
+116.992033 287.175906 l
+119.945868 300.919102 l
+121.422786 307.530619 l
+122.899703 313.20487 l
+123.638162 315.534212 l
+124.376621 317.458778 l
+125.115079 318.942817 l
+125.853538 319.963368 l
+126.591997 320.511112 l
+127.330455 320.590725 l
+128.068914 320.220716 l
+128.807373 319.432762 l
+129.545832 318.270542 l
+130.28429 316.788132 l
+131.761208 313.11879 l
+135.453502 303.141148 l
+136.930419 300.180319 l
+137.668878 299.102165 l
+138.407336 298.318675 l
+139.145795 297.833352 l
+139.884254 297.636588 l
+140.622713 297.706204 l
+141.361171 298.008433 l
+142.09963 298.499287 l
+143.576548 299.830331 l
+145.053465 301.213809 l
+145.791924 301.762194 l
+146.530383 302.130086 l
+147.268841 302.258795 l
+148.0073 302.095933 l
+148.745759 301.597036 l
+149.484218 300.726897 l
+150.222676 299.460565 l
+150.961135 297.783999 l
+151.699594 295.694373 l
+153.176511 290.32011 l
+154.653429 283.529675 l
+156.130346 275.659545 l
+161.299557 246.311846 l
+162.776475 239.332986 l
+164.253392 233.617911 l
+165.73031 229.30811 l
+166.468768 227.682207 l
+167.207227 226.390827 l
+167.945686 225.409086 l
+168.684145 224.703997 l
+169.422603 224.235504 l
+170.161062 223.957733 l
+171.63798 223.770506 l
+173.114897 223.716526 l
+173.853356 223.60747 l
+174.591815 223.3792 l
+175.330273 222.989846 l
+176.068732 222.404457 l
+176.807191 221.596188 l
+177.545649 220.54724 l
+178.284108 219.249509 l
+179.761026 215.925485 l
+181.237943 211.757911 l
+183.453319 204.56093 l
+185.668696 197.453693 l
+187.145613 193.510782 l
+187.884072 191.932279 l
+188.622531 190.6719 l
+189.360989 189.76232 l
+190.099448 189.227437 l
+190.837907 189.081699 l
+191.576365 189.329743 l
+192.314824 189.966356 l
+193.053283 190.976756 l
+193.791742 192.337163 l
+194.5302 194.015644 l
+196.007118 198.165009 l
+198.222494 205.641199 l
+201.176329 215.763708 l
+202.653246 220.059452 l
+204.130164 223.503141 l
+204.868623 224.86462 l
+205.607081 225.979252 l
+206.34554 226.851424 l
+207.083999 227.492583 l
+207.822458 227.920686 l
+208.560916 228.159498 l
+209.299375 228.237776 l
+210.776293 228.047063 l
+213.730128 227.329401 l
+214.468586 227.300525 l
+215.207045 227.400585 l
+215.945504 227.658011 l
+216.683962 228.096608 l
+217.422421 228.734956 l
+218.16088 229.585952 l
+218.899339 230.656493 l
+220.376256 233.452993 l
+221.853174 237.057487 l
+223.330091 241.312943 l
+229.237761 259.648124 l
+230.714678 263.12094 l
+231.453137 264.52061 l
+232.191596 265.668538 l
+232.930055 266.549998 l
+233.668513 267.154928 l
+234.406972 267.477838 l
+235.145431 267.517582 l
+235.88389 267.277005 l
+236.622348 266.762484 l
+237.360807 265.983396 l
+238.099266 264.951518 l
+238.837725 263.680409 l
+240.314642 260.4799 l
+241.791559 256.502977 l
+243.268477 251.863741 l
+245.483853 243.867467 l
+247.699229 234.826342 l
+249.914606 224.897049 l
+252.868441 210.555122 l
+259.514569 177.406596 l
+261.729945 167.816838 l
+263.206863 162.259555 l
+264.68378 157.484697 l
+266.160698 153.539672 l
+267.637615 150.423388 l
+269.114533 148.088526 l
+270.59145 146.448795 l
+272.068368 145.39004 l
+273.545285 144.783683 l
+275.022203 144.50078 l
+277.237579 144.434728 l
+280.929872 144.667165 l
+283.883707 145.002512 l
+286.099084 145.508347 l
+287.576001 146.062986 l
+289.052919 146.837397 l
+290.529836 147.842585 l
+292.745212 149.718095 l
+296.437506 153.087114 l
+297.914423 154.128525 l
+299.391341 154.77071 l
+300.1298 154.901599 l
+300.868258 154.889135 l
+301.606717 154.725178 l
+302.345176 154.405657 l
+303.083635 153.930969 l
+304.560552 152.541498 l
+306.037469 150.655545 l
+308.252846 147.284069 l
+310.468222 143.975311 l
+311.945139 142.231838 l
+312.683598 141.58608 l
+313.422057 141.121929 l
+314.160516 140.856653 l
+314.898974 140.801961 l
+315.637433 140.963551 l
+316.375892 141.340864 l
+317.114351 141.927062 l
+317.852809 142.709222 l
+319.329727 144.782003 l
+320.806644 147.354759 l
+324.498938 154.255873 l
+325.975855 156.530015 l
+327.452773 158.236653 l
+328.191232 158.846275 l
+328.92969 159.288041 l
+329.668149 159.564781 l
+330.406608 159.684454 l
+331.145066 159.659633 l
+332.621984 159.245716 l
+334.098901 158.48741 l
+337.791195 156.267831 l
+339.268113 155.631512 l
+340.74503 155.245487 l
+342.221948 155.086935 l
+345.914241 154.972701 l
+347.391159 154.606216 l
+348.129617 154.263104 l
+348.868076 153.785785 l
+349.606535 153.156672 l
+350.344994 152.361546 l
+351.821911 150.236869 l
+353.298829 147.386578 l
+354.775746 143.868213 l
+356.991122 137.673177 l
+359.944957 129.031805 l
+361.421875 125.263727 l
+362.898792 122.306977 l
+363.637251 121.226423 l
+364.37571 120.453248 l
+365.114168 120.012642 l
+365.852627 119.923724 l
+366.591086 120.19896 l
+367.329545 120.843745 l
+368.068003 121.856182 l
+368.806462 123.227072 l
+369.544921 124.940106 l
+371.021838 129.294455 l
+372.498756 134.666778 l
+374.714132 143.920477 l
+378.406426 159.626508 l
+379.883343 165.148169 l
+381.360261 169.961599 l
+382.837178 174.013844 l
+384.314095 177.341725 l
+385.791013 180.053911 l
+387.26793 182.304867 l
+389.483307 185.185971 l
+394.652518 191.652281 l
+397.606353 195.25808 l
+399.08327 196.688016 l
+399.821729 197.234926 l
+400.560188 197.639991 l
+401.298646 197.88173 l
+402.037105 197.940104 l
+402.775564 197.797092 l
+403.514023 197.437194 l
+404.252481 196.84787 l
+404.99094 196.019905 l
+405.729399 194.94769 l
+406.467858 193.629408 l
+407.944775 190.266929 l
+409.421692 185.995825 l
+410.89861 180.938308 l
+413.113986 172.266898 l
+418.283197 150.93961 l
+419.760115 145.603705 l
+421.237032 140.955642 l
+422.71395 137.118913 l
+424.190867 134.165306 l
+424.929326 133.027791 l
+425.667785 132.114541 l
+426.406243 131.420515 l
+427.144702 130.938084 l
+427.883161 130.657328 l
+428.62162 130.566349 l
+429.360078 130.651609 l
+430.098537 130.898275 l
+430.836996 131.290561 l
+431.575455 131.812069 l
+431.575455 131.812069 l
+stroke
+grestore
+1.5 setlinewidth
+1 0 0 setrgbcolor
+gsave
+44.66 84.53 405.34 250.27 rectclip
+94.669481 251.648878 m
+94.669481 298.326886 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+93.616649 251.648878 m
+95.722312 251.648878 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+93.616649 298.326886 m
+95.722312 298.326886 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+136.782727 258.381283 m
+136.782727 310.445215 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+135.729896 258.381283 m
+137.835558 258.381283 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+135.729896 310.445215 m
+137.835558 310.445215 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+147.311039 290.248 m
+147.311039 317.626447 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+146.258208 290.248 m
+148.36387 290.248 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+146.258208 317.626447 m
+148.36387 317.626447 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+168.367662 213.94741 m
+168.367662 248.058262 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+167.314831 213.94741 m
+169.420494 213.94741 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+167.314831 248.058262 m
+169.420494 248.058262 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+189.424286 163.229959 m
+189.424286 208.112659 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+188.371455 163.229959 m
+190.477117 163.229959 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+188.371455 208.112659 m
+190.477117 208.112659 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+199.952597 184.324828 m
+199.952597 238.184068 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+198.899766 184.324828 m
+201.005429 184.324828 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+198.899766 238.184068 m
+201.005429 238.184068 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+210.480909 218.43568 m
+210.480909 246.262954 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+209.428078 218.43568 m
+211.53374 218.43568 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+209.428078 246.262954 m
+211.53374 246.262954 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+221.009221 209.45914 m
+221.009221 259.727764 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+219.95639 209.45914 m
+222.062052 209.45914 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+219.95639 259.727764 m
+222.062052 259.727764 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+273.650779 121.040221 m
+273.650779 156.048727 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+272.597948 121.040221 m
+274.70361 121.040221 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+272.597948 156.048727 m
+274.70361 156.048727 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+305.235714 129.567934 m
+305.235714 173.104153 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+304.182883 129.567934 m
+306.288545 129.567934 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+304.182883 173.104153 m
+306.288545 173.104153 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+326.292338 145.725706 m
+326.292338 170.411191 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+325.239506 145.725706 m
+327.345169 145.725706 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+325.239506 170.411191 m
+327.345169 170.411191 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+336.820649 129.567934 m
+336.820649 174.450634 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+335.767818 129.567934 m
+337.873481 129.567934 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+335.767818 174.450634 m
+337.873481 174.450634 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+347.348961 142.13509 m
+347.348961 167.718229 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+346.29613 142.13509 m
+348.401792 142.13509 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+346.29613 167.718229 m
+348.401792 167.718229 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+357.877273 117.898432 m
+357.877273 146.62336 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+356.824442 117.898432 m
+358.930104 117.898432 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+356.824442 146.62336 m
+358.930104 146.62336 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+368.405584 95.905909 m
+368.405584 148.418668 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+367.352753 95.905909 m
+369.458416 95.905909 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+367.352753 148.418668 m
+369.458416 148.418668 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+378.933896 151.560457 m
+378.933896 174.899461 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+377.881065 151.560457 m
+379.986727 151.560457 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+377.881065 174.899461 m
+379.986727 174.899461 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+389.462208 170.860018 m
+389.462208 197.789638 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+388.409377 170.860018 m
+390.515039 170.860018 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+388.409377 197.789638 m
+390.515039 197.789638 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+421.047143 121.937875 m
+421.047143 160.536997 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+419.994312 121.937875 m
+422.099974 121.937875 l
+stroke
+grestore
+gsave
+44.66 84.53 405.34 250.27 rectclip
+419.994312 160.536997 m
+422.099974 160.536997 l
+stroke
+grestore
+0.8 setlinewidth
+0 setlinejoin
+0 setgray
+gsave
+44.66 84.53 m
+44.66 334.8 l
+stroke
+grestore
+gsave
+450 84.53 m
+450 334.8 l
+stroke
+grestore
+gsave
+44.66 84.53 m
+450 84.53 l
+stroke
+grestore
+gsave
+44.66 334.8 m
+450 334.8 l
+stroke
+grestore
+1 setlinewidth
+1 setlinejoin
+0 setlinecap
+0 0.502 0 setrgbcolor
+gsave
+44.66 84.53 405.34 250.27 rectclip
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -3 m
+0.795609 -3 1.55874 -2.683901 2.12132 -2.12132 c
+2.683901 -1.55874 3 -0.795609 3 0 c
+3 0.795609 2.683901 1.55874 2.12132 2.12132 c
+1.55874 2.683901 0.795609 3 0 3 c
+-0.795609 3 -1.55874 2.683901 -2.12132 2.12132 c
+-2.683901 1.55874 -3 0.795609 -3 0 c
+-3 -0.795609 -2.683901 -1.55874 -2.12132 -2.12132 c
+-1.55874 -2.683901 -0.795609 -3 0 -3 c
+cl
+
+gsave
+0 0.502 0 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+63.0845 278.354 o
+73.6129 300.571 o
+84.1412 281.271 o
+105.198 273.417 o
+115.726 281.945 o
+126.254 320.319 o
+157.839 265.787 o
+178.896 217.987 o
+231.538 264.665 o
+242.066 255.688 o
+252.594 211.928 o
+263.122 162.557 o
+284.179 145.052 o
+294.707 151.56 o
+315.764 141.013 o
+399.991 197.341 o
+410.519 182.305 o
+431.575 131.812 o
+grestore
+0 setlinejoin
+0.8 setgray
+gsave
+288 281.45625 m
+443 281.45625 l
+444.333333 281.45625 445 282.122917 445 283.45625 c
+445 327.8 l
+445 329.133333 444.333333 329.8 443 329.8 c
+288 329.8 l
+286.666667 329.8 286 329.133333 286 327.8 c
+286 283.45625 l
+286 282.122917 286.666667 281.45625 288 281.45625 c
+cl
+gsave
+1 setgray
+fill
+grestore
+stroke
+grestore
+2 setlinewidth
+1 setlinejoin
+2 setlinecap
+0 0 1 setrgbcolor
+gsave
+290 321.70625 m
+300 321.70625 l
+310 321.70625 l
+stroke
+grestore
+0 setgray
+/DejaVuSans 10.000 selectfont
+gsave
+
+318 318.206 translate
+0 rotate
+0 0 m /M glyphshow
+8.62793 0 m /e glyphshow
+14.7803 0 m /a glyphshow
+20.9082 0 m /n glyphshow
+27.2461 0 m /space glyphshow
+30.4248 0 m /k glyphshow
+36.2158 0 m /r glyphshow
+40.3271 0 m /i glyphshow
+43.1055 0 m /g glyphshow
+49.4531 0 m /i glyphshow
+52.2314 0 m /n glyphshow
+58.5693 0 m /g glyphshow
+grestore
+1 setlinewidth
+0 setlinecap
+0 0.502 0 setrgbcolor
+gsave
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -3 m
+0.795609 -3 1.55874 -2.683901 2.12132 -2.12132 c
+2.683901 -1.55874 3 -0.795609 3 0 c
+3 0.795609 2.683901 1.55874 2.12132 2.12132 c
+1.55874 2.683901 0.795609 3 0 3 c
+-0.795609 3 -1.55874 2.683901 -2.12132 2.12132 c
+-2.683901 1.55874 -3 0.795609 -3 0 c
+-3 -0.795609 -2.683901 -1.55874 -2.12132 -2.12132 c
+-1.55874 -2.683901 -0.795609 -3 0 -3 c
+cl
+
+gsave
+0 0.502 0 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+300 305.753 o
+grestore
+0 setgray
+gsave
+318 303.128 translate
+0 rotate
+/DejaVuSans 10.0 selectfont
+0 0.40625 moveto
+/L glyphshow
+5.57129 0.40625 moveto
+/i glyphshow
+8.34961 0.40625 moveto
+/q glyphshow
+14.6973 0.40625 moveto
+/u glyphshow
+21.0352 0.40625 moveto
+/i glyphshow
+23.8135 0.40625 moveto
+/d glyphshow
+30.1611 0.40625 moveto
+/space glyphshow
+33.3398 0.40625 moveto
+/parenleft glyphshow
+37.2412 0.40625 moveto
+/v glyphshow
+43.1592 0.40625 moveto
+/o glyphshow
+49.2773 0.40625 moveto
+/l glyphshow
+52.0557 0.40625 moveto
+/u glyphshow
+58.3936 0.40625 moveto
+/m glyphshow
+68.1348 0.40625 moveto
+/e glyphshow
+74.2871 0.40625 moveto
+/space glyphshow
+79.4141 0.40625 moveto
+/greaterequal glyphshow
+89.7412 0.40625 moveto
+/space glyphshow
+92.9199 0.40625 moveto
+/two glyphshow
+99.2822 0.40625 moveto
+/zero glyphshow
+105.645 0.40625 moveto
+/zero glyphshow
+112.007 0.40625 moveto
+/zero glyphshow
+118.369 0.40625 moveto
+/parenright glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+1 0 0 setrgbcolor
+gsave
+290 291.034375 m
+300 291.034375 l
+310 291.034375 l
+stroke
+grestore
+0 setgray
+/DejaVuSans 10.000 selectfont
+gsave
+
+318 287.534 translate
+0 rotate
+0 0 m /I glyphshow
+2.94922 0 m /l glyphshow
+5.72754 0 m /l glyphshow
+8.50586 0 m /i glyphshow
+11.2842 0 m /q glyphshow
+17.6318 0 m /u glyphshow
+23.9697 0 m /i glyphshow
+26.748 0 m /d glyphshow
+grestore
+
+end
+showpage

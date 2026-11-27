@@ -1,5 +1,17 @@
+import os
 import numpy as np
+import matplotlib.pyplot as plt
 from scipy.integrate import quad
+
+FIG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'figures')
+FIG_FORMATS = ['pdf', 'png', 'jpeg', 'eps']
+
+# save current figure to figures/<plot>/n<n>/<dataset>/<fmt>/<plot>.<fmt>
+def save_figure(plot, n, dataset):
+    for fmt in FIG_FORMATS:
+        out_dir = os.path.join(FIG_DIR, plot, f'n{n}', dataset, fmt)
+        os.makedirs(out_dir, exist_ok=True)
+        plt.savefig(os.path.join(out_dir, f'{plot}.{fmt}'))
 
 
 # Derivative of f

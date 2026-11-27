@@ -4,23 +4,36 @@ import matplotlib.pyplot as plt
 from nelson_siegel_utils import constrained_fit_nelson_siegel
 from vector_draw_utils import conditional_gaussian_params, rejection_sample_gaussian
 from kriging_utils import kriging_func
-from data import t, y_mid, y_low, y_high
+from utils import save_figure
+from data import t, y_mid, y_low, y_high, y_mid_volume, y_last, y_last_low, y_last_high, y_last_volume, date_labels, month_labels
+
+# DATASET = 'historical_futures'   # wti_prices.csv
+DATASET = 'present_futures'      # CME futures curve
+DATASET = os.environ.get('DATASET', DATASET)  # run_all_figures.py overrides
+
+VOLUME_THRESHOLD = 2000  # contracts traded; at or above -> liquid (exact point), below -> illiquid (interval)
+
+if DATASET == 'historical_futures':
+    y, lo, hi, vol, x_labels, x_title = y_mid, y_low, y_high, y_mid_volume, date_labels, 'Date'
+else:
+    y, lo, hi, vol, x_labels, x_title = y_last, y_last_low, y_last_high, y_last_volume, month_labels, 'Contract Month'
+
+# drop months without a price (present set has gaps); t keeps the full grid for the axis
+mask  = ~np.isnan(np.asarray(y, float))
+t_obs = np.asarray(t, float)[mask]
+y, lo, hi, vol = (np.asarray(a, float)[mask] for a in (y, lo, hi, vol))
 
 
-FIG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'figures')
-for fmt in ['pdf', 'png', 'jpeg', 'eps']:
-    os.makedirs(os.path.join(FIG_DIR, fmt), exist_ok=True)
 
-
-
-def split_liquid_illiquid(t, y_mid, y_low, y_high, threshold=0.0):
+def split_liquid_illiquid(t, y_mid, y_low, y_high, volume, threshold):
     t      = np.array(t)
     y_mid  = np.array(y_mid)
     y_low  = np.array(y_low)
     y_high = np.array(y_high)
+    volume = np.array(volume)
 
-    spread = y_high - y_low
-    liquid_mask = spread <= threshold
+    # liquid = actively traded -> treat price as exact; illiquid -> keep [low, high] interval
+    liquid_mask = volume >= threshold
 
     x_e       = t[liquid_mask]
     z_e_hat   = y_mid[liquid_mask]
@@ -30,9 +43,9 @@ def split_liquid_illiquid(t, y_mid, y_low, y_high, threshold=0.0):
     return x_e, z_e_hat, x_i, intervals
 
 
-def sample_illiquid_prices(t, y_mid, y_low, y_high, threshold, sigma_sq, rho, S, penalty_w=1e6):
+def sample_illiquid_prices(t, y_mid, y_low, y_high, volume, threshold, sigma_sq, rho, S, penalty_w=1e6):
     # Split into liquid (equality) and illiquid (interval) points
-    x_e, z_e_hat, x_i, intervals = split_liquid_illiquid(t, y_mid, y_low, y_high, threshold)
+    x_e, z_e_hat, x_i, intervals = split_liquid_illiquid(t, y_mid, y_low, y_high, volume, threshold)
     print("done: 1")
     y_i_mid = np.array([(low + high) / 2 for _, low, high in intervals])
 
@@ -59,8 +72,8 @@ def sample_illiquid_prices(t, y_mid, y_low, y_high, threshold, sigma_sq, rho, S,
 # ---------- Execute ---------- #
 rho = 1.0
 samples, x_i, x_e, z_e_hat, ns_params, intervals = sample_illiquid_prices(
-    t, y_mid, y_low, y_high,
-    threshold=1.0,
+    t_obs, y, lo, hi, vol,
+    threshold=VOLUME_THRESHOLD,
     sigma_sq=1.0,
     rho=rho,
     S=10,
@@ -79,8 +92,7 @@ samples, x_i, x_e, z_e_hat, ns_params, intervals = sample_illiquid_prices(
 # plt.grid(alpha=0.3)
 # plt.xlabel(r'$t$')
 # plt.ylabel('Price')
-# for fmt in ['pdf', 'png', 'jpeg', 'eps']:
-#     plt.savefig(os.path.join(FIG_DIR, fmt, f'data.{fmt}'))
+# save_figure('data', len(t), DATASET)
 # plt.show()
 
 
@@ -112,7 +124,7 @@ for curve in kriging_curves:
     plt.plot(t_fit, curve, color='blue', alpha=0.3)
 
 plt.plot(t_fit, mean_curve, color='blue', linewidth=2, label='Mean kriging')
-plt.scatter(x_e, z_e_hat, color='green', zorder=5, label='Liquid')
+plt.scatter(x_e, z_e_hat, color='green', zorder=5, label=f'Liquid (volume $\\geq$ {VOLUME_THRESHOLD})')
 
 for j, (t_j, low_j, high_j) in enumerate(intervals):
     label = 'Illiquid' if j == 0 else None
@@ -124,10 +136,11 @@ for j, (t_j, low_j, high_j) in enumerate(intervals):
     
 plt.legend()
 plt.grid(alpha=0.3)
-plt.xlabel(r'$t$')
+plt.xticks(t, x_labels, rotation=90)
+plt.xlabel(x_title)
 plt.ylabel('Price')
+plt.tight_layout()
 
-for fmt in ['pdf', 'png', 'jpeg', 'eps']:
-    plt.savefig(os.path.join(FIG_DIR, fmt, f'average_kriging_curve.{fmt}'))
+save_figure('average_kriging_curve', len(t), DATASET)
 
 plt.show()

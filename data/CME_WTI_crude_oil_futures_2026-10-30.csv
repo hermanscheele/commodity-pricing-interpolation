@@ -1,0 +1,110 @@
+﻿Month,Contract,Options,Chart,Last (USD/bbl),Change (CME display),Prior Settle (USD/bbl),Open (USD/bbl),High (USD/bbl),Low (USD/bbl),Volume (contracts),Updated (CT),Change (USD/bbl),Change (%),Source URL,Screenshot
+2026-12-01,CLZ26,OPT,Available,104.72,+2.72 (+2.67%),102.0,102.8,104.99,102.43,192968,30 Oct 2026 12:37:56 CT,2.72,0.026699999999999998,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-01-01,CLF27,OPT,Available,102.75,+2.61 (+2.61%),100.14,100.78,103.01,100.47,82874,30 Oct 2026 12:37:51 CT,2.61,0.026099999999999998,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-02-01,CLG27,OPT,Available,100.46,+2.37 (+2.42%),98.09,98.7,100.72,98.34,49445,30 Oct 2026 12:37:51 CT,2.37,0.0242,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-03-01,CLH27,OPT,Available,98.0,+2.12 (+2.21%),95.88,96.32,98.21,96.07,33198,30 Oct 2026 12:37:50 CT,2.12,0.022099999999999998,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-04-01,CLJ27,OPT,Available,95.6,+1.86 (+1.98%),93.74,94.01,95.81,93.9,20985,30 Oct 2026 12:37:51 CT,1.86,0.019799999999999998,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-05-01,CLK27,OPT,Available,93.35,+1.58 (+1.72%),91.77,92.03,93.6,91.87,17059,30 Oct 2026 12:37:51 CT,1.58,0.0172,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-06-01,CLM27,OPT,Available,91.31,+1.38 (+1.53%),89.93,90.13,91.64,89.95,35028,30 Oct 2026 12:37:51 CT,1.38,0.015300000000000001,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-07-01,CLN27,OPT,Available,89.43,+1.25 (+1.42%),88.18,88.26,89.68,88.17,8327,30 Oct 2026 12:36:35 CT,1.25,0.014199999999999999,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-08-01,CLQ27,OPT,Available,87.62,+1.06 (+1.22%),86.56,86.61,87.96,86.48,4641,30 Oct 2026 12:37:14 CT,1.06,0.012199999999999999,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-09-01,CLU27,OPT,Available,86.0,+0.94 (+1.11%),85.06,85.16,86.38,84.95,7218,30 Oct 2026 12:34:36 CT,0.94,0.0111,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-10-01,CLV27,OPT,Available,84.56,+0.83 (+0.99%),83.73,83.65,84.83,83.65,1692,30 Oct 2026 12:33:56 CT,0.83,0.009899999999999999,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-11-01,CLX27,OPT,Available,83.29,+0.75 (+0.91%),82.54,82.5,83.54,82.5,1474,30 Oct 2026 12:33:49 CT,0.75,0.0091,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2027-12-01,CLZ27,OPT,Available,82.13,+0.67 (+0.82%),81.46,81.45,82.51,81.29,25080,30 Oct 2026 12:37:17 CT,0.67,0.008199999999999999,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.24.png
+2028-01-01,CLF28,OPT,Available,81.32,+0.88 (+1.09%),80.44,81.24,81.32,81.24,880,30 Oct 2026 12:27:19 CT,0.88,0.0109,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-02-01,CLG28,OPT,Available,80.33,+0.81 (+1.02%),79.52,80.32,80.33,80.32,714,30 Oct 2026 12:10:56 CT,0.81,0.0102,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-03-01,CLH28,OPT,Available,79.18,+0.47 (+0.60%),78.71,78.72,79.33,78.72,1791,30 Oct 2026 12:36:52 CT,0.47,0.006,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-04-01,CLJ28,OPT,Available,,,77.99,,,,506,30 Oct 2026 12:15:04 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-05-01,CLK28,OPT,Available,,,77.35,,,,312,30 Oct 2026 12:18:31 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-06-01,CLM28,OPT,Available,77.08,+0.31 (+0.40%),76.77,76.76,77.46,76.63,4921,30 Oct 2026 12:37:51 CT,0.31,0.004,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-07-01,CLN28,OPT,Available,,,76.21,,,,471,30 Oct 2026 11:58:18 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-08-01,CLQ28,OPT,Available,,,75.69,,,,502,30 Oct 2026 11:58:18 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-09-01,CLU28,OPT,Available,,,75.21,,,,804,30 Oct 2026 12:35:02 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-10-01,CLV28,OPT,Available,,,74.78,,,,286,30 Oct 2026 12:27:41 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-11-01,CLX28,OPT,Available,,,74.39,,,,328,30 Oct 2026 12:27:41 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2028-12-01,CLZ28,OPT,Available,74.16,+0.15 (+0.20%),74.01,73.93,74.54,73.79,9535,30 Oct 2026 12:37:51 CT,0.15,0.002,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.56.42.png
+2029-01-01,CLF29,OPT,Available,,,73.59,,,,185,30 Oct 2026 12:28:10 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-02-01,CLG29,OPT,Available,,,73.17,,,,17,30 Oct 2026 12:18:26 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-03-01,CLH29,OPT,Available,,,72.76,,,,108,30 Oct 2026 12:35:01 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-04-01,CLJ29,OPT,Available,,,72.37,,,,151,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-05-01,CLK29,OPT,Available,,,71.99,,,,96,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-06-01,CLM29,OPT,Available,71.96,+0.35 (+0.49%),71.61,71.62,72.02,71.59,1759,30 Oct 2026 12:33:24 CT,0.35,0.0049,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-07-01,CLN29,OPT,Available,,,71.21,,,,0,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-08-01,CLQ29,OPT,Available,,,70.84,,,,0,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-09-01,CLU29,OPT,Available,,,70.48,,,,38,30 Oct 2026 11:26:43 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-10-01,CLV29,OPT,Available,,,70.14,,,,0,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-11-01,CLX29,OPT,Available,,,69.8,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2029-12-01,CLZ29,OPT,Available,69.43,UNCH (UNCH),69.43,69.41,69.74,69.26,2545,30 Oct 2026 12:37:34 CT,0.0,0.0,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.07.png
+2030-01-01,CLF30,OPT,Available,,,69.03,,,,0,30 Oct 2026 09:04:24 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-02-01,CLG30,OPT,Available,,,68.68,,,,0,30 Oct 2026 09:04:25 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-03-01,CLH30,OPT,Available,,,68.35,,,,0,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-04-01,CLJ30,OPT,Available,,,68.02,,,,0,30 Oct 2026 09:04:29 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-05-01,CLK30,OPT,Available,,,67.73,,,,0,30 Oct 2026 09:04:21 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-06-01,CLM30,OPT,Available,,,67.36,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-07-01,CLN30,OPT,Available,,,66.96,,,,0,30 Oct 2026 09:04:25 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-08-01,CLQ30,OPT,Available,,,66.65,,,,0,30 Oct 2026 09:04:26 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-09-01,CLU30,OPT,Available,,,66.37,,,,0,30 Oct 2026 09:04:26 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-10-01,CLV30,OPT,Available,,,66.09,,,,0,30 Oct 2026 09:04:26 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-11-01,CLX30,OPT,Available,,,65.78,,,,0,30 Oct 2026 09:04:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2030-12-01,CLZ30,OPT,Available,65.0,-0.42 (-0.64%),65.42,65.0,65.0,65.0,443,30 Oct 2026 12:11:24 CT,-0.42,-0.0064,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.57.46.png
+2031-01-01,CLF31,OPT,Available,,,65.02,,,,0,30 Oct 2026 09:04:21 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-02-01,CLG31,OPT,Available,,,64.71,,,,0,29 Oct 2026 18:13:08 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-03-01,CLH31,OPT,Available,,,64.43,,,,0,29 Oct 2026 18:15:49 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-04-01,CLJ31,OPT,Available,,,64.16,,,,0,29 Oct 2026 18:14:45 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-05-01,CLK31,OPT,Available,,,63.81,,,,0,29 Oct 2026 18:15:32 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-06-01,CLM31,OPT,Available,,,63.54,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-07-01,CLN31,OPT,Available,,,63.2,,,,0,30 Oct 2026 09:04:23 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-08-01,CLQ31,OPT,Available,,,62.94,,,,0,29 Oct 2026 18:15:54 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-09-01,CLU31,OPT,Available,,,62.64,,,,0,29 Oct 2026 18:13:12 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-10-01,CLV31,OPT,Available,,,62.36,,,,0,29 Oct 2026 18:15:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-11-01,CLX31,OPT,Available,,,62.11,,,,0,30 Oct 2026 09:04:24 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2031-12-01,CLZ31,OPT,Available,,,61.8,,,,76,30 Oct 2026 11:54:15 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.03.png
+2032-01-01,CLF32,OPT,Available,,,61.44,,,,0,30 Oct 2026 09:04:29 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-02-01,CLG32,OPT,Available,,,61.19,,,,0,29 Oct 2026 18:13:57 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-03-01,CLH32,OPT,Available,,,60.97,,,,0,29 Oct 2026 18:13:42 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-04-01,CLJ32,OPT,Available,,,60.72,,,,0,29 Oct 2026 18:14:28 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-05-01,CLK32,OPT,Available,,,60.42,,,,0,29 Oct 2026 18:14:02 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-06-01,CLM32,OPT,Available,,,60.14,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-07-01,CLN32,OPT,Available,,,59.86,,,,0,29 Oct 2026 18:14:20 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-08-01,CLQ32,OPT,Available,,,59.57,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-09-01,CLU32,OPT,Available,,,59.32,,,,0,29 Oct 2026 18:13:05 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-10-01,CLV32,OPT,Available,,,59.09,,,,0,29 Oct 2026 18:15:57 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-11-01,CLX32,OPT,Available,,,58.8,,,,100,30 Oct 2026 11:50:02 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2032-12-01,CLZ32,OPT,Available,,,58.61,,,,220,30 Oct 2026 11:50:02 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.18.png
+2033-01-01,CLF33,OPT,Available,,,58.35,,,,100,30 Oct 2026 11:50:02 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-02-01,CLG33,OPT,Available,,,58.17,,,,0,29 Oct 2026 18:16:01 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-03-01,CLH33,OPT,Available,,,57.98,,,,0,29 Oct 2026 18:15:13 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-04-01,CLJ33,OPT,Available,,,57.73,,,,0,29 Oct 2026 18:14:48 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-05-01,CLK33,OPT,Available,,,57.49,,,,0,29 Oct 2026 18:12:35 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-06-01,CLM33,OPT,Available,,,57.21,,,,0,30 Oct 2026 09:04:27 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-07-01,CLN33,OPT,Available,,,56.92,,,,0,29 Oct 2026 18:14:49 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-08-01,CLQ33,OPT,Available,,,56.67,,,,0,29 Oct 2026 18:15:33 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-09-01,CLU33,OPT,Available,,,56.43,,,,0,29 Oct 2026 18:15:38 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-10-01,CLV33,OPT,Available,,,56.23,,,,0,29 Oct 2026 18:15:39 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-11-01,CLX33,OPT,Available,,,56.06,,,,0,29 Oct 2026 18:15:23 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2033-12-01,CLZ33,OPT,Available,,,55.92,,,,19,30 Oct 2026 10:49:11 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.32.png
+2034-01-01,CLF34,OPT,Available,,,55.7,,,,0,29 Oct 2026 18:15:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-02-01,CLG34,OPT,Available,,,55.53,,,,0,29 Oct 2026 18:13:36 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-03-01,CLH34,OPT,Available,,,55.3,,,,0,29 Oct 2026 18:13:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-04-01,CLJ34,OPT,Available,,,55.09,,,,0,29 Oct 2026 18:13:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-05-01,CLK34,OPT,Available,,,54.93,,,,0,29 Oct 2026 18:13:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-06-01,CLM34,OPT,Available,,,54.81,,,,0,30 Oct 2026 09:04:19 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-07-01,CLN34,OPT,Available,,,54.65,,,,0,29 Oct 2026 18:13:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-08-01,CLQ34,OPT,Available,,,54.54,,,,0,29 Oct 2026 18:15:20 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-09-01,CLU34,OPT,Available,,,54.43,,,,0,29 Oct 2026 18:13:12 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-10-01,CLV34,OPT,Available,,,54.31,,,,0,29 Oct 2026 18:15:30 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-11-01,CLX34,OPT,Available,,,54.18,,,,0,29 Oct 2026 18:13:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2034-12-01,CLZ34,OPT,Available,54.25,+0.39 (+0.72%),53.86,53.9,54.25,53.9,18,30 Oct 2026 10:49:11 CT,0.39,0.0072,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.58.49.png
+2035-01-01,CLF35,OPT,Available,,,53.77,,,,0,29 Oct 2026 18:15:15 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-02-01,CLG35,OPT,Available,,,53.63,,,,0,29 Oct 2026 18:15:27 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-03-01,CLH35,OPT,Available,,,53.47,,,,0,29 Oct 2026 18:15:36 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-04-01,CLJ35,OPT,Available,,,53.29,,,,0,29 Oct 2026 18:15:33 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-05-01,CLK35,OPT,Available,,,53.08,,,,0,29 Oct 2026 18:15:20 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-06-01,CLM35,OPT,Available,,,52.88,,,,0,29 Oct 2026 18:15:36 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-07-01,CLN35,OPT,Available,,,52.65,,,,0,29 Oct 2026 18:15:21 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-08-01,CLQ35,OPT,Available,,,52.51,,,,0,29 Oct 2026 18:15:16 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-09-01,CLU35,OPT,Available,,,52.38,,,,0,29 Oct 2026 18:15:26 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-10-01,CLV35,OPT,Available,,,52.25,,,,0,29 Oct 2026 18:15:30 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-11-01,CLX35,OPT,Available,,,52.17,,,,0,29 Oct 2026 18:15:24 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
+2035-12-01,CLZ35,OPT,Available,,,52.01,,,,0,30 Oct 2026 09:04:18 CT,,,https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.quotes.html,Screenshot 2026-10-30 at 18.59.03.png
